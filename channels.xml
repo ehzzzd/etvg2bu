@@ -16,7 +16,6 @@
   <channel id="ontvtonight-69043310-wnbc" site="ontvtonight.com" xmltv_id="ontvtonight-69043310-wnbc" site_id="us#69043310/wnbc" lang="es">WNBC</channel>
   <channel id="ontvtonight-69033222-abc-5-puerto-rico-hdtv" site="ontvtonight.com" xmltv_id="ontvtonight-69033222-abc-5-puerto-rico-hdtv" site_id="us#69033222/abc-5-puerto-rico-hdtv" lang="es">ABC 5 Puerto Rico HDTV</channel>
   <channel id="ontvtonight-3561879181-wsee-puerto-rico" site="ontvtonight.com" xmltv_id="ontvtonight-3561879181-wsee-puerto-rico" site_id="us#3561879181/wsee-puerto-rico" lang="es">WSEE (Puerto Rico)</channel>
-  <channel id="ontvtonight-69028613-wsjx" site="ontvtonight.com" xmltv_id="ontvtonight-69028613-wsjx" site_id="us#69028613/wsjx" lang="es">WSJX</channel>
   <channel id="ontvtonight-69046950-fx-east" site="ontvtonight.com" xmltv_id="ontvtonight-69046950-fx-east" site_id="us#69046950/fx-east" lang="es">FX (East)</channel>
   <channel id="ontvtonight-69047095-cable-news-network" site="ontvtonight.com" xmltv_id="ontvtonight-69047095-cable-news-network" site_id="us#69047095/cable-news-network" lang="es">Cable News Network</channel>
   <channel id="ontvtonight-69047084-hln" site="ontvtonight.com" xmltv_id="ontvtonight-69047084-hln" site_id="us#69047084/hln" lang="es">HLN</channel>
@@ -96,4 +95,5 @@
   <channel id="ontvtonight-69030396-babyfirst-tv" site="ontvtonight.com" xmltv_id="ontvtonight-69030396-babyfirst-tv" site_id="us#69030396/babyfirst-tv" lang="es">BabyFirst TV</channel>
   <channel id="ontvtonight-69026062-view-bill" site="ontvtonight.com" xmltv_id="ontvtonight-69026062-view-bill" site_id="us#69026062/view-bill" lang="es">View Bill</channel>
   <channel id="ontvtonight-69024341-pass-time-games" site="ontvtonight.com" xmltv_id="ontvtonight-69024341-pass-time-games" site_id="us#69024341/pass-time-games" lang="es">Pass Time Games</channel>
+  <channel id="ontvtonight-1476877321-popular" site="ontvtonight.com" xmltv_id="ontvtonight-1476877321-popular" site_id="us#1476877321/popular" lang="es">Popular</channel>
 </channels>
