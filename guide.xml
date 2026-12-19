@@ -1816,10 +1816,10 @@
   <programme start="20261219233000 -0400" stop="20261220000000 -0400" channel="ontvtonight-69042646-wipr">
     <title lang="es">Euromaxx</title>
   </programme>
-  <programme start="20261220000000 -0400" stop="20261220013000 -0400" channel="ontvtonight-69042646-wipr">
+  <programme start="20261220000000 -0400" stop="20261220010000 -0400" channel="ontvtonight-69042646-wipr">
     <title lang="es">Un buen día</title>
   </programme>
-  <programme start="20261220000000 -0400" stop="20261220010000 -0400" channel="ontvtonight-69042646-wipr">
+  <programme start="20261220000000 -0400" stop="20261220013000 -0400" channel="ontvtonight-69042646-wipr">
     <title lang="es">Un buen día</title>
   </programme>
   <programme start="20261220013000 -0400" stop="20261220023000 -0400" channel="ontvtonight-69042646-wipr">
@@ -2355,11 +2355,11 @@
     <title lang="es">La Finca de Hoy</title>
   </programme>
   <programme start="20261220080000 -0400" stop="20261220090000 -0400" channel="ontvtonight-69023927-caracol-tv-internacional">
-    <title lang="es">Sábados Felices</title>
-  </programme>
-  <programme start="20261220080000 -0400" stop="20261220090000 -0400" channel="ontvtonight-69023927-caracol-tv-internacional">
     <title lang="es">Santa Misa</title>
   </programme>
+  <programme start="20261220080000 -0400" stop="20261220090000 -0400" channel="ontvtonight-69023927-caracol-tv-internacional">
+    <title lang="es">Sábados Felices</title>
+  </programme>
   <programme start="20261220090000 -0400" stop="20261220093000 -0400" channel="ontvtonight-69023927-caracol-tv-internacional">
     <title lang="es">Deportes 360</title>
   </programme>
@@ -2377,12 +2377,12 @@
   </programme>
   <programme start="20261220100000 -0400" stop="20261220103000 -0400" channel="ontvtonight-69023927-caracol-tv-internacional">
     <title lang="es">Diario de Diana</title>
-  </programme>
-  <programme start="20261220103000 -0400" stop="20261220110000 -0400" channel="ontvtonight-69023927-caracol-tv-internacional">
-    <title lang="es">De moda con Ericka</title>
   </programme>
   <programme start="20261220103000 -0400" stop="20261220113000 -0400" channel="ontvtonight-69023927-caracol-tv-internacional">
     <title lang="es">Random 360</title>
+  </programme>
+  <programme start="20261220103000 -0400" stop="20261220110000 -0400" channel="ontvtonight-69023927-caracol-tv-internacional">
+    <title lang="es">De moda con Ericka</title>
   </programme>
   <programme start="20261220110000 -0400" stop="20261220113000 -0400" channel="ontvtonight-69023927-caracol-tv-internacional">
     <title lang="es">La dolce vita</title>
@@ -2412,16 +2412,16 @@
     <title lang="es">La red</title>
   </programme>
   <programme start="20261220180000 -0400" stop="20261220190000 -0400" channel="ontvtonight-69023927-caracol-tv-internacional">
-    <title lang="es">Se dice de mi</title>
-  </programme>
-  <programme start="20261220180000 -0400" stop="20261220190000 -0400" channel="ontvtonight-69023927-caracol-tv-internacional">
     <title lang="es">Expediente final</title>
   </programme>
-  <programme start="20261220190000 -0400" stop="20261220200000 -0400" channel="ontvtonight-69023927-caracol-tv-internacional">
-    <title lang="es">Noticias 19:00 Caracol</title>
+  <programme start="20261220180000 -0400" stop="20261220190000 -0400" channel="ontvtonight-69023927-caracol-tv-internacional">
+    <title lang="es">Se dice de mi</title>
   </programme>
   <programme start="20261220190000 -0400" stop="20261220203000 -0400" channel="ontvtonight-69023927-caracol-tv-internacional">
     <title lang="es">Noticias 19:00 PM Caracol</title>
+  </programme>
+  <programme start="20261220190000 -0400" stop="20261220200000 -0400" channel="ontvtonight-69023927-caracol-tv-internacional">
+    <title lang="es">Noticias 19:00 Caracol</title>
   </programme>
   <programme start="20261220200000 -0400" stop="20261220230000 -0400" channel="ontvtonight-69023927-caracol-tv-internacional">
     <title lang="es">Sábados Felices</title>
@@ -2435,11 +2435,11 @@
   <programme start="20261220223000 -0400" stop="20261220230000 -0400" channel="ontvtonight-69023927-caracol-tv-internacional">
     <title lang="es">Una mirada al mundo</title>
   </programme>
-  <programme start="20261220230000 -0400" stop="20261221000000 -0400" channel="ontvtonight-69023927-caracol-tv-internacional">
-    <title lang="es">Se dice de mi</title>
-  </programme>
   <programme start="20261220230000 -0400" stop="20261220233000 -0400" channel="ontvtonight-69023927-caracol-tv-internacional">
     <title lang="es">Las mujeres de mi tierra</title>
+  </programme>
+  <programme start="20261220230000 -0400" stop="20261221000000 -0400" channel="ontvtonight-69023927-caracol-tv-internacional">
+    <title lang="es">Se dice de mi</title>
   </programme>
   <programme start="20261220233000 -0400" stop="20261221003000 -0400" channel="ontvtonight-69023927-caracol-tv-internacional">
     <title lang="es">La sartén por el mango</title>
@@ -3604,11 +3604,11 @@
   <programme start="20261219230000 -0400" stop="20261219233500 -0400" channel="ontvtonight-69043310-wnbc">
     <title lang="es">News 4 New York at 11</title>
   </programme>
-  <programme start="20261219233500 -0400" stop="20261220003600 -0400" channel="ontvtonight-69043310-wnbc">
+  <programme start="20261219233500 -0400" stop="20261220003500 -0400" channel="ontvtonight-69043310-wnbc">
     <title lang="es">The Tonight Show Starring Jimmy Fallon</title>
     <desc lang="es">Tim Allen; Amanda Seyfried; Amelia Dimoldenberg; Erykah Badu - Season 13, Episode 141</desc>
   </programme>
-  <programme start="20261219233500 -0400" stop="20261220003500 -0400" channel="ontvtonight-69043310-wnbc">
+  <programme start="20261219233500 -0400" stop="20261220003600 -0400" channel="ontvtonight-69043310-wnbc">
     <title lang="es">The Tonight Show Starring Jimmy Fallon</title>
     <desc lang="es">Tim Allen; Amanda Seyfried; Amelia Dimoldenberg; Erykah Badu - Season 13, Episode 141</desc>
   </programme>
@@ -4432,10 +4432,10 @@
   <programme start="20261219190500 -0400" stop="20261219230500 -0400" channel="ontvtonight-69046950-fx-east">
     <title lang="es">Avengers: Endgame (2019)</title>
   </programme>
-  <programme start="20261219230500 -0400" stop="20261220000500 -0400" channel="ontvtonight-69046950-fx-east">
+  <programme start="20261219230500 -0400" stop="20261220013500 -0400" channel="ontvtonight-69046950-fx-east">
     <title lang="es">Violent Night (2023)</title>
   </programme>
-  <programme start="20261219230500 -0400" stop="20261220013500 -0400" channel="ontvtonight-69046950-fx-east">
+  <programme start="20261219230500 -0400" stop="20261220000500 -0400" channel="ontvtonight-69046950-fx-east">
     <title lang="es">Violent Night (2023)</title>
   </programme>
   <programme start="20261220013500 -0400" stop="20261220034000 -0400" channel="ontvtonight-69046950-fx-east">
@@ -6122,10 +6122,10 @@
   <programme start="20261218230000 -0400" stop="20261219000000 -0400" channel="ontvtonight-376725991-wjpx-america-teve-puerto-rico">
     <title lang="es">Consultas con Cordero</title>
   </programme>
-  <programme start="20261219000000 -0400" stop="20261219010000 -0400" channel="ontvtonight-376725991-wjpx-america-teve-puerto-rico">
+  <programme start="20261219000000 -0400" stop="20261219080000 -0400" channel="ontvtonight-376725991-wjpx-america-teve-puerto-rico">
     <title lang="es">Fin de transmisión</title>
   </programme>
-  <programme start="20261219000000 -0400" stop="20261219080000 -0400" channel="ontvtonight-376725991-wjpx-america-teve-puerto-rico">
+  <programme start="20261219000000 -0400" stop="20261219010000 -0400" channel="ontvtonight-376725991-wjpx-america-teve-puerto-rico">
     <title lang="es">Fin de transmisión</title>
   </programme>
   <programme start="20261219080000 -0400" stop="20261219160000 -0400" channel="ontvtonight-376725991-wjpx-america-teve-puerto-rico">
@@ -6606,10 +6606,10 @@
   <programme start="20261220200000 -0400" stop="20261220220300 -0400" channel="ontvtonight-69047159-lifetime-television-east">
     <title lang="es">Love on the Christmas List (2026)</title>
   </programme>
-  <programme start="20261220220300 -0400" stop="20261221000100 -0400" channel="ontvtonight-69047159-lifetime-television-east">
+  <programme start="20261220220300 -0400" stop="20261220230300 -0400" channel="ontvtonight-69047159-lifetime-television-east">
     <title lang="es">A Cowboy Christmas Romance (2023)</title>
   </programme>
-  <programme start="20261220220300 -0400" stop="20261220230300 -0400" channel="ontvtonight-69047159-lifetime-television-east">
+  <programme start="20261220220300 -0400" stop="20261221000100 -0400" channel="ontvtonight-69047159-lifetime-television-east">
     <title lang="es">A Cowboy Christmas Romance (2023)</title>
   </programme>
   <programme start="20261221000100 -0400" stop="20261221020400 -0400" channel="ontvtonight-69047159-lifetime-television-east">
@@ -8893,163 +8893,163 @@
     <desc lang="es">This Isn&amp;#039;t the G-League - Rickea Jackson/Jordan Chiles (Extended)</desc>
   </programme>
   <programme start="20261220060000 -0400" stop="20261220063000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
-    <title lang="es">American Dad!</title>
-    <desc lang="es">Santa, Schmanta - Season 13, Episode 1</desc>
-  </programme>
-  <programme start="20261220060000 -0400" stop="20261220063000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">Foul Play with Anthony Davis</title>
     <desc lang="es">Pocket Salad! - Season 2, Episode 6</desc>
   </programme>
-  <programme start="20261220063000 -0400" stop="20261220070000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
+  <programme start="20261220060000 -0400" stop="20261220063000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">American Dad!</title>
-    <desc lang="es">Yule. Tide. Repeat. - Season 15, Episode 22</desc>
+    <desc lang="es">Santa, Schmanta - Season 13, Episode 1</desc>
   </programme>
   <programme start="20261220063000 -0400" stop="20261220070000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">Foul Play with Anthony Davis</title>
     <desc lang="es">AD, We Have a Problem! - Season 2, Episode 7</desc>
   </programme>
-  <programme start="20261220070000 -0400" stop="20261220073000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
-    <title lang="es">American Dad</title>
-    <desc lang="es">The Grounch - Season 17, Episode 22</desc>
+  <programme start="20261220063000 -0400" stop="20261220070000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
+    <title lang="es">American Dad!</title>
+    <desc lang="es">Yule. Tide. Repeat. - Season 15, Episode 22</desc>
   </programme>
   <programme start="20261220070000 -0400" stop="20261220073000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">The Office</title>
     <desc lang="es">St. Patrick&amp;#039;s Day - Season 6, Episode 19</desc>
   </programme>
-  <programme start="20261220073000 -0400" stop="20261220080000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
-    <title lang="es">American Dad!</title>
-    <desc lang="es">Nasty Christmas - Season 19, Episode 9</desc>
+  <programme start="20261220070000 -0400" stop="20261220073000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
+    <title lang="es">American Dad</title>
+    <desc lang="es">The Grounch - Season 17, Episode 22</desc>
   </programme>
   <programme start="20261220073000 -0400" stop="20261220080000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">The Office</title>
     <desc lang="es">New Leads - Season 6, Episode 20</desc>
   </programme>
-  <programme start="20261220080000 -0400" stop="20261220083000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
-    <title lang="es">The Office</title>
-    <desc lang="es">Christmas Party - Season 2, Episode 10</desc>
+  <programme start="20261220073000 -0400" stop="20261220080000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
+    <title lang="es">American Dad!</title>
+    <desc lang="es">Nasty Christmas - Season 19, Episode 9</desc>
   </programme>
   <programme start="20261220080000 -0400" stop="20261220083000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">The Office</title>
     <desc lang="es">Happy Hour - Season 6, Episode 21</desc>
   </programme>
-  <programme start="20261220083000 -0400" stop="20261220090000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
+  <programme start="20261220080000 -0400" stop="20261220083000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">The Office</title>
-    <desc lang="es">A Benihana Christmas, Part 1 - Season 3, Episode 10</desc>
+    <desc lang="es">Christmas Party - Season 2, Episode 10</desc>
   </programme>
   <programme start="20261220083000 -0400" stop="20261220090000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">The Office</title>
     <desc lang="es">Secretary&amp;#039;s Day - Season 6, Episode 22</desc>
   </programme>
-  <programme start="20261220090000 -0400" stop="20261220093000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
+  <programme start="20261220083000 -0400" stop="20261220090000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">The Office</title>
-    <desc lang="es">A Benihana Christmas, Part 2 - Season 3, Episode 11</desc>
+    <desc lang="es">A Benihana Christmas, Part 1 - Season 3, Episode 10</desc>
   </programme>
   <programme start="20261220090000 -0400" stop="20261220093000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">Friends</title>
     <desc lang="es">The One with the Dozen Lasagnas - Season 1, Episode 12</desc>
   </programme>
-  <programme start="20261220093000 -0400" stop="20261220100000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
+  <programme start="20261220090000 -0400" stop="20261220093000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">The Office</title>
-    <desc lang="es">Moroccan Christmas - Season 5, Episode 11</desc>
+    <desc lang="es">A Benihana Christmas, Part 2 - Season 3, Episode 11</desc>
   </programme>
   <programme start="20261220093000 -0400" stop="20261220100000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">Friends</title>
     <desc lang="es">The One with the Boobies - Season 1, Episode 13</desc>
   </programme>
-  <programme start="20261220100000 -0400" stop="20261220103000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
+  <programme start="20261220093000 -0400" stop="20261220100000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">The Office</title>
-    <desc lang="es">Secret Santa - Season 6, Episode 13</desc>
+    <desc lang="es">Moroccan Christmas - Season 5, Episode 11</desc>
   </programme>
   <programme start="20261220100000 -0400" stop="20261220103000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">Friends</title>
     <desc lang="es">The One with the Candy Hearts - Season 1, Episode 14</desc>
   </programme>
-  <programme start="20261220103000 -0400" stop="20261220110000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
+  <programme start="20261220100000 -0400" stop="20261220103000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">The Office</title>
-    <desc lang="es">Classy Christmas, Part 1 - Season 7, Episode 11</desc>
+    <desc lang="es">Secret Santa - Season 6, Episode 13</desc>
   </programme>
   <programme start="20261220103000 -0400" stop="20261220110000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">Friends</title>
     <desc lang="es">The One with the Stoned Guy - Season 1, Episode 15</desc>
   </programme>
-  <programme start="20261220110000 -0400" stop="20261220113000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
+  <programme start="20261220103000 -0400" stop="20261220110000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">The Office</title>
-    <desc lang="es">Classy Christmas, Part 2 - Season 7, Episode 12</desc>
+    <desc lang="es">Classy Christmas, Part 1 - Season 7, Episode 11</desc>
   </programme>
   <programme start="20261220110000 -0400" stop="20261220113000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">Friends</title>
     <desc lang="es">The One with Two Parts: Part 1 - Season 1, Episode 16</desc>
   </programme>
-  <programme start="20261220113000 -0400" stop="20261220120000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
-    <title lang="es">Dr. Seuss: How the Grinch Stole Christmas (1966)</title>
+  <programme start="20261220110000 -0400" stop="20261220113000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
+    <title lang="es">The Office</title>
+    <desc lang="es">Classy Christmas, Part 2 - Season 7, Episode 12</desc>
   </programme>
   <programme start="20261220113000 -0400" stop="20261220120000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">Friends</title>
     <desc lang="es">The One with Two Parts: Part 2 - Season 1, Episode 17</desc>
   </programme>
-  <programme start="20261220120000 -0400" stop="20261220123000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
-    <title lang="es">Friends</title>
-    <desc lang="es">The One with Phoebe&amp;#039;s Dad - Season 2, Episode 9</desc>
+  <programme start="20261220113000 -0400" stop="20261220120000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
+    <title lang="es">Dr. Seuss: How the Grinch Stole Christmas (1966)</title>
   </programme>
   <programme start="20261220120000 -0400" stop="20261220123000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">Friends</title>
     <desc lang="es">The One with All the Poker - Season 1, Episode 18</desc>
   </programme>
-  <programme start="20261220123000 -0400" stop="20261220130000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
+  <programme start="20261220120000 -0400" stop="20261220123000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">Friends</title>
-    <desc lang="es">The One Where Rachel Quits - Season 3, Episode 10</desc>
+    <desc lang="es">The One with Phoebe&amp;#039;s Dad - Season 2, Episode 9</desc>
   </programme>
   <programme start="20261220123000 -0400" stop="20261220130000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">Friends</title>
     <desc lang="es">The One Where the Monkey Gets Away - Season 1, Episode 19</desc>
   </programme>
-  <programme start="20261220130000 -0400" stop="20261220133000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
+  <programme start="20261220123000 -0400" stop="20261220130000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">Friends</title>
-    <desc lang="es">The One with the Girl from Poughkeepsie - Season 4, Episode 10</desc>
+    <desc lang="es">The One Where Rachel Quits - Season 3, Episode 10</desc>
   </programme>
   <programme start="20261220130000 -0400" stop="20261220133000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">Friends</title>
     <desc lang="es">The One with the Evil Orthodontist - Season 1, Episode 20</desc>
   </programme>
-  <programme start="20261220133000 -0400" stop="20261220140000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
+  <programme start="20261220130000 -0400" stop="20261220133000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">Friends</title>
-    <desc lang="es">The One with the Inappropriate Sister - Season 5, Episode 10</desc>
+    <desc lang="es">The One with the Girl from Poughkeepsie - Season 4, Episode 10</desc>
   </programme>
   <programme start="20261220133000 -0400" stop="20261220140000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">Friends</title>
     <desc lang="es">The One with the Fake Monica - Season 1, Episode 21</desc>
   </programme>
-  <programme start="20261220140000 -0400" stop="20261220143000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
+  <programme start="20261220133000 -0400" stop="20261220140000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">Friends</title>
-    <desc lang="es">The One With the Routine - Season 6, Episode 10</desc>
+    <desc lang="es">The One with the Inappropriate Sister - Season 5, Episode 10</desc>
   </programme>
   <programme start="20261220140000 -0400" stop="20261220143000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">Friends</title>
     <desc lang="es">The One with the Ick Factor - Season 1, Episode 22</desc>
   </programme>
-  <programme start="20261220143000 -0400" stop="20261220150000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
+  <programme start="20261220140000 -0400" stop="20261220143000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">Friends</title>
-    <desc lang="es">The One with All the Candy - Season 7, Episode 9</desc>
+    <desc lang="es">The One With the Routine - Season 6, Episode 10</desc>
   </programme>
   <programme start="20261220143000 -0400" stop="20261220150000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">Friends</title>
     <desc lang="es">The One with the Birth - Season 1, Episode 23</desc>
   </programme>
-  <programme start="20261220150000 -0400" stop="20261220153000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
+  <programme start="20261220143000 -0400" stop="20261220150000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">Friends</title>
-    <desc lang="es">The One with the Holiday Armadillo - Season 7, Episode 10</desc>
+    <desc lang="es">The One with All the Candy - Season 7, Episode 9</desc>
   </programme>
   <programme start="20261220150000 -0400" stop="20261220153000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">Friends</title>
     <desc lang="es">The One Where Rachel Finds Out - Season 1, Episode 24</desc>
   </programme>
-  <programme start="20261220153000 -0400" stop="20261220160000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
+  <programme start="20261220150000 -0400" stop="20261220153000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">Friends</title>
-    <desc lang="es">The One with Monica&amp;#039;s Boots - Season 8, Episode 10</desc>
+    <desc lang="es">The One with the Holiday Armadillo - Season 7, Episode 10</desc>
   </programme>
   <programme start="20261220153000 -0400" stop="20261220190000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">College Football Playoff First Round</title>
     <desc lang="es">Boise State at Texas</desc>
+  </programme>
+  <programme start="20261220153000 -0400" stop="20261220160000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
+    <title lang="es">Friends</title>
+    <desc lang="es">The One with Monica&amp;#039;s Boots - Season 8, Episode 10</desc>
   </programme>
   <programme start="20261220160000 -0400" stop="20261220163000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">Friends</title>
@@ -9076,19 +9076,19 @@
     <desc lang="es">The Cooper Extraction - Season 7, Episode 11</desc>
   </programme>
   <programme start="20261220190000 -0400" stop="20261220193000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
-    <title lang="es">The Big Bang Theory</title>
-    <desc lang="es">The Clean Room Infiltration - Season 8, Episode 11</desc>
-  </programme>
-  <programme start="20261220190000 -0400" stop="20261220193000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">College Football Playoff Studio</title>
   </programme>
-  <programme start="20261220193000 -0400" stop="20261220200000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
+  <programme start="20261220190000 -0400" stop="20261220193000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">The Big Bang Theory</title>
-    <desc lang="es">The Holiday Summation - Season 10, Episode 12</desc>
+    <desc lang="es">The Clean Room Infiltration - Season 8, Episode 11</desc>
   </programme>
   <programme start="20261220193000 -0400" stop="20261220230000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">College Football Playoff First Round</title>
     <desc lang="es">Texas Tech at Miami</desc>
+  </programme>
+  <programme start="20261220193000 -0400" stop="20261220200000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Holiday Summation - Season 10, Episode 12</desc>
   </programme>
   <programme start="20261220200000 -0400" stop="20261220203000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">The Big Bang Theory</title>
@@ -9114,12 +9114,12 @@
     <title lang="es">The Big Bang Theory</title>
     <desc lang="es">The Conjugal Conjecture - Season 10, Episode 1</desc>
   </programme>
+  <programme start="20261220230000 -0400" stop="20261221000000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
+    <title lang="es">College Football Playoff Postgame</title>
+  </programme>
   <programme start="20261220230000 -0400" stop="20261220233000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">The Big Bang Theory</title>
     <desc lang="es">The Military Miniaturization - Season 10, Episode 2</desc>
-  </programme>
-  <programme start="20261220230000 -0400" stop="20261221000000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
-    <title lang="es">College Football Playoff Postgame</title>
   </programme>
   <programme start="20261220233000 -0400" stop="20261221003000 -0400" channel="ontvtonight-69046986-tbs-superstation-east">
     <title lang="es">The Big Bang Theory</title>
@@ -9829,11 +9829,11 @@
   <programme start="20261219220000 -0400" stop="20261219230000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
     <title lang="es">The Xtra Time</title>
   </programme>
-  <programme start="20261219230000 -0400" stop="20261220000000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
+  <programme start="20261219230000 -0400" stop="20261220010000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
     <title lang="es">Fútbol: Ligue 1</title>
     <desc lang="es">Paris Saint-Germain vs. Paris FC</desc>
   </programme>
-  <programme start="20261219230000 -0400" stop="20261220010000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
+  <programme start="20261219230000 -0400" stop="20261220000000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
     <title lang="es">Fútbol: Ligue 1</title>
     <desc lang="es">Paris Saint-Germain vs. Paris FC</desc>
   </programme>
@@ -9845,13 +9845,13 @@
     <title lang="es">90 in 30</title>
     <desc lang="es">Kasimpasa vs. Fenerbahce, 09/21/25</desc>
   </programme>
-  <programme start="20261220010000 -0400" stop="20261220030000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
-    <title lang="es">Pádel</title>
-    <desc lang="es">Final femenina Premier Padel Tour Finals Barcelona</desc>
-  </programme>
   <programme start="20261220010000 -0400" stop="20261220023000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
     <title lang="es">Balandrismo</title>
     <desc lang="es">Día 1 Brasil Sail GP</desc>
+  </programme>
+  <programme start="20261220010000 -0400" stop="20261220030000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
+    <title lang="es">Pádel</title>
+    <desc lang="es">Final femenina Premier Padel Tour Finals Barcelona</desc>
   </programme>
   <programme start="20261220023000 -0400" stop="20261220030000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
     <title lang="es">El mejor box de la historia</title>
@@ -9922,12 +9922,12 @@
   <programme start="20261220080000 -0400" stop="20261220083000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
     <title lang="es">Programación pagada</title>
   </programme>
-  <programme start="20261220083000 -0400" stop="20261220083500 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
-    <title lang="es">The Express Preview</title>
-  </programme>
   <programme start="20261220083000 -0400" stop="20261220103000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
     <title lang="es">Fútbol turco: Süper Lig</title>
     <desc lang="es">Kasımpaşa vs. Fenerbahçe</desc>
+  </programme>
+  <programme start="20261220083000 -0400" stop="20261220083500 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
+    <title lang="es">The Express Preview</title>
   </programme>
   <programme start="20261220083500 -0400" stop="20261220104500 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
     <title lang="es">Fútbol: Copa de Francia</title>
@@ -9955,11 +9955,11 @@
     <desc lang="es">Kasimpasa vs. Fenerbahce, 09/21/25</desc>
   </programme>
   <programme start="20261220133000 -0400" stop="20261220140000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
-    <title lang="es">Los mejores goles de los mundiales</title>
-  </programme>
-  <programme start="20261220133000 -0400" stop="20261220140000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
     <title lang="es">Los mejores goles de la Euro</title>
   </programme>
+  <programme start="20261220133000 -0400" stop="20261220140000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
+    <title lang="es">Los mejores goles de los mundiales</title>
+  </programme>
   <programme start="20261220140000 -0400" stop="20261220143000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
     <title lang="es">Los mejores goles de los mundiales</title>
   </programme>
@@ -9977,44 +9977,44 @@
   </programme>
   <programme start="20261220145000 -0400" stop="20261220170000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
     <title lang="es">Fútbol: Copa de Francia</title>
-  </programme>
-  <programme start="20261220170000 -0400" stop="20261220173000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
-    <title lang="es">90 in 30</title>
-    <desc lang="es">Galatasaray vs Alanyaspor</desc>
   </programme>
   <programme start="20261220170000 -0400" stop="20261220173000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
     <title lang="es">This Is Paris</title>
     <desc lang="es">Paris Saint Germain vs. Paris FC</desc>
   </programme>
-  <programme start="20261220173000 -0400" stop="20261220180000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
+  <programme start="20261220170000 -0400" stop="20261220173000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
     <title lang="es">90 in 30</title>
-    <desc lang="es">Kasimpasa vs. Fenerbahce, 09/21/25</desc>
+    <desc lang="es">Galatasaray vs Alanyaspor</desc>
   </programme>
   <programme start="20261220173000 -0400" stop="20261220180000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
     <title lang="es">Ligue 1 - Highlights Show</title>
     <desc lang="es">Matchday 14</desc>
   </programme>
-  <programme start="20261220180000 -0400" stop="20261220200000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
-    <title lang="es">Fútbol turco: Süper Lig</title>
-    <desc lang="es">Besiktas vs. Rizespor</desc>
+  <programme start="20261220173000 -0400" stop="20261220180000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
+    <title lang="es">90 in 30</title>
+    <desc lang="es">Kasimpasa vs. Fenerbahce, 09/21/25</desc>
   </programme>
   <programme start="20261220180000 -0400" stop="20261220200000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
     <title lang="es">Fútbol turco: Süper Lig</title>
     <desc lang="es">Galatasaray vs. Alanyaspor</desc>
   </programme>
-  <programme start="20261220200000 -0400" stop="20261220220000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
-    <title lang="es">Fútbol: Copa de Francia</title>
+  <programme start="20261220180000 -0400" stop="20261220200000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
+    <title lang="es">Fútbol turco: Süper Lig</title>
+    <desc lang="es">Besiktas vs. Rizespor</desc>
   </programme>
   <programme start="20261220200000 -0400" stop="20261220220000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
     <title lang="es">Fútbol: Copa de Francia</title>
   </programme>
-  <programme start="20261220220000 -0400" stop="20261220230000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
-    <title lang="es">Fútbol: Conmebol Libertadores</title>
-    <desc lang="es">Atlético Mineiro vs. Boca</desc>
+  <programme start="20261220200000 -0400" stop="20261220220000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
+    <title lang="es">Fútbol: Copa de Francia</title>
   </programme>
   <programme start="20261220220000 -0400" stop="20261220230000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
     <title lang="es">Fútbol: Conmebol Libertadores</title>
     <desc lang="es">Estudiantes vs. Palmeiras</desc>
+  </programme>
+  <programme start="20261220220000 -0400" stop="20261220230000 -0400" channel="ontvtonight-305596635-bein-sports-spanish">
+    <title lang="es">Fútbol: Conmebol Libertadores</title>
+    <desc lang="es">Atlético Mineiro vs. Boca</desc>
   </programme>
   <programme start="20261218220100 -0400" stop="20261219010000 -0400" channel="ontvtonight-317907389-bein-sports-english">
     <title lang="es">ONE Friday Fights - OFF 175</title>
@@ -10108,11 +10108,11 @@
     <title lang="es">Powerboat Racing</title>
     <desc lang="es">Aquabikes Highlights Season Review Part 2 Runabout and Freestyle</desc>
   </programme>
-  <programme start="20261219220100 -0400" stop="20261220010000 -0400" channel="ontvtonight-317907389-bein-sports-english">
+  <programme start="20261219220100 -0400" stop="20261219230100 -0400" channel="ontvtonight-317907389-bein-sports-english">
     <title lang="es">ONE Friday Fights 2026</title>
     <desc lang="es">OFF 182: Dedduanglek vs. Dotsenko</desc>
   </programme>
-  <programme start="20261219220100 -0400" stop="20261219230100 -0400" channel="ontvtonight-317907389-bein-sports-english">
+  <programme start="20261219220100 -0400" stop="20261220010000 -0400" channel="ontvtonight-317907389-bein-sports-english">
     <title lang="es">ONE Friday Fights 2026</title>
     <desc lang="es">OFF 182: Dedduanglek vs. Dotsenko</desc>
   </programme>
@@ -10120,19 +10120,19 @@
     <title lang="es">Naiza Diamond Fight Night Part 3</title>
   </programme>
   <programme start="20261220010000 -0400" stop="20261220020000 -0400" channel="ontvtonight-317907389-bein-sports-english">
-    <title lang="es">ONE Vault 2024</title>
-    <desc lang="es">Volume 16</desc>
-  </programme>
-  <programme start="20261220010000 -0400" stop="20261220020000 -0400" channel="ontvtonight-317907389-bein-sports-english">
     <title lang="es">ONE Vault 2023</title>
     <desc lang="es">Volume 29</desc>
   </programme>
-  <programme start="20261220020000 -0400" stop="20261220023000 -0400" channel="ontvtonight-317907389-bein-sports-english">
-    <title lang="es">ONE Weekly</title>
+  <programme start="20261220010000 -0400" stop="20261220020000 -0400" channel="ontvtonight-317907389-bein-sports-english">
+    <title lang="es">ONE Vault 2024</title>
+    <desc lang="es">Volume 16</desc>
   </programme>
   <programme start="20261220020000 -0400" stop="20261220030000 -0400" channel="ontvtonight-317907389-bein-sports-english">
     <title lang="es">ONE Vault 2023</title>
     <desc lang="es">ONE Vault 23: Volume 30</desc>
+  </programme>
+  <programme start="20261220020000 -0400" stop="20261220023000 -0400" channel="ontvtonight-317907389-bein-sports-english">
+    <title lang="es">ONE Weekly</title>
   </programme>
   <programme start="20261220023000 -0400" stop="20261220033000 -0400" channel="ontvtonight-317907389-bein-sports-english">
     <title lang="es">ONE Vault 2023</title>
@@ -10195,13 +10195,13 @@
   <programme start="20261220073000 -0400" stop="20261220080000 -0400" channel="ontvtonight-317907389-bein-sports-english">
     <title lang="es">Paid Programming</title>
   </programme>
-  <programme start="20261220080000 -0400" stop="20261220100000 -0400" channel="ontvtonight-317907389-bein-sports-english">
-    <title lang="es">Coupe de France Soccer</title>
-    <desc lang="es">Nice vs. Toulouse</desc>
-  </programme>
   <programme start="20261220080000 -0400" stop="20261220083000 -0400" channel="ontvtonight-317907389-bein-sports-english">
     <title lang="es">90 in 30</title>
     <desc lang="es">Saint-Pierre Milizac vs. Paris Saint-Germain</desc>
+  </programme>
+  <programme start="20261220080000 -0400" stop="20261220100000 -0400" channel="ontvtonight-317907389-bein-sports-english">
+    <title lang="es">Coupe de France Soccer</title>
+    <desc lang="es">Nice vs. Toulouse</desc>
   </programme>
   <programme start="20261220083000 -0400" stop="20261220083500 -0400" channel="ontvtonight-317907389-bein-sports-english">
     <title lang="es">The Express Preview</title>
@@ -10237,39 +10237,39 @@
     <desc lang="es">Palmeiras vs. Toluca</desc>
   </programme>
   <programme start="20261220133000 -0400" stop="20261220140000 -0400" channel="ontvtonight-317907389-bein-sports-english">
-    <title lang="es">90 in 30</title>
-    <desc lang="es">Palmeiras vs. Mamelodi Sundowns</desc>
-  </programme>
-  <programme start="20261220133000 -0400" stop="20261220140000 -0400" channel="ontvtonight-317907389-bein-sports-english">
     <title lang="es">Ligue 1 Highlight Show</title>
   </programme>
-  <programme start="20261220140000 -0400" stop="20261220143000 -0400" channel="ontvtonight-317907389-bein-sports-english">
+  <programme start="20261220133000 -0400" stop="20261220140000 -0400" channel="ontvtonight-317907389-bein-sports-english">
     <title lang="es">90 in 30</title>
+    <desc lang="es">Palmeiras vs. Mamelodi Sundowns</desc>
   </programme>
   <programme start="20261220140000 -0400" stop="20261220143000 -0400" channel="ontvtonight-317907389-bein-sports-english">
     <title lang="es">Ligue 1 Show</title>
   </programme>
-  <programme start="20261220143000 -0400" stop="20261220145000 -0400" channel="ontvtonight-317907389-bein-sports-english">
-    <title lang="es">Best of beIN Sports</title>
+  <programme start="20261220140000 -0400" stop="20261220143000 -0400" channel="ontvtonight-317907389-bein-sports-english">
+    <title lang="es">90 in 30</title>
   </programme>
   <programme start="20261220143000 -0400" stop="20261220145000 -0400" channel="ontvtonight-317907389-bein-sports-english">
     <title lang="es">Best of beIN Sports</title>
   </programme>
-  <programme start="20261220145000 -0400" stop="20261220170000 -0400" channel="ontvtonight-317907389-bein-sports-english">
-    <title lang="es">Coupe de France Soccer</title>
-    <desc lang="es">Round of 64: Saint-Pierre Milizac vs. Paris Saint-Germain</desc>
+  <programme start="20261220143000 -0400" stop="20261220145000 -0400" channel="ontvtonight-317907389-bein-sports-english">
+    <title lang="es">Best of beIN Sports</title>
   </programme>
   <programme start="20261220145000 -0400" stop="20261220170000 -0400" channel="ontvtonight-317907389-bein-sports-english">
     <title lang="es">Coupe de France Soccer</title>
     <desc lang="es">Lens vs. Reipertswiller</desc>
   </programme>
-  <programme start="20261220170000 -0400" stop="20261220190000 -0400" channel="ontvtonight-317907389-bein-sports-english">
-    <title lang="es">FIFA Intercontinental Cup Soccer</title>
-    <desc lang="es">Final: Paris Saint-Germain vs. Mamelodi Sundowns</desc>
+  <programme start="20261220145000 -0400" stop="20261220170000 -0400" channel="ontvtonight-317907389-bein-sports-english">
+    <title lang="es">Coupe de France Soccer</title>
+    <desc lang="es">Round of 64: Saint-Pierre Milizac vs. Paris Saint-Germain</desc>
   </programme>
   <programme start="20261220170000 -0400" stop="20261220173000 -0400" channel="ontvtonight-317907389-bein-sports-english">
     <title lang="es">90 in 30</title>
     <desc lang="es">Saint-Pierre Milizac vs. Paris Saint-Germain</desc>
+  </programme>
+  <programme start="20261220170000 -0400" stop="20261220190000 -0400" channel="ontvtonight-317907389-bein-sports-english">
+    <title lang="es">FIFA Intercontinental Cup Soccer</title>
+    <desc lang="es">Final: Paris Saint-Germain vs. Mamelodi Sundowns</desc>
   </programme>
   <programme start="20261220173000 -0400" stop="20261220180000 -0400" channel="ontvtonight-317907389-bein-sports-english">
     <title lang="es">90 in 30</title>
@@ -10292,26 +10292,26 @@
     <desc lang="es">Men Semifinal 2 Puerto Rico vs. Canada</desc>
   </programme>
   <programme start="20261220210000 -0400" stop="20261220213000 -0400" channel="ontvtonight-317907389-bein-sports-english">
-    <title lang="es">FISE World Series</title>
-    <desc lang="es">Japan Highlights</desc>
-  </programme>
-  <programme start="20261220210000 -0400" stop="20261220213000 -0400" channel="ontvtonight-317907389-bein-sports-english">
     <title lang="es">FIBA 3x3 AmeriCup Basketball</title>
     <desc lang="es">Men Third Place Brazil vs. Puerto Rico El Salvador</desc>
   </programme>
-  <programme start="20261220213000 -0400" stop="20261220220000 -0400" channel="ontvtonight-317907389-bein-sports-english">
-    <title lang="es">World Rowing Beach Sprint</title>
-    <desc lang="es">Finals Highlights</desc>
+  <programme start="20261220210000 -0400" stop="20261220213000 -0400" channel="ontvtonight-317907389-bein-sports-english">
+    <title lang="es">FISE World Series</title>
+    <desc lang="es">Japan Highlights</desc>
   </programme>
   <programme start="20261220213000 -0400" stop="20261220220000 -0400" channel="ontvtonight-317907389-bein-sports-english">
     <title lang="es">FIBA 3x3 AmeriCup Basketball</title>
     <desc lang="es">Men Final United States vs. Canada El Salvador</desc>
   </programme>
-  <programme start="20261220220000 -0400" stop="20261220230000 -0400" channel="ontvtonight-317907389-bein-sports-english">
-    <title lang="es">Naiza Diamond Fight Night</title>
+  <programme start="20261220213000 -0400" stop="20261220220000 -0400" channel="ontvtonight-317907389-bein-sports-english">
+    <title lang="es">World Rowing Beach Sprint</title>
+    <desc lang="es">Finals Highlights</desc>
   </programme>
   <programme start="20261220220000 -0400" stop="20261220230000 -0400" channel="ontvtonight-317907389-bein-sports-english">
     <title lang="es">Naiza Fighting Championship 85</title>
+  </programme>
+  <programme start="20261220220000 -0400" stop="20261220230000 -0400" channel="ontvtonight-317907389-bein-sports-english">
+    <title lang="es">Naiza Diamond Fight Night</title>
   </programme>
   <programme start="20261220230000 -0400" stop="20261221000000 -0400" channel="ontvtonight-317907389-bein-sports-english">
     <title lang="es">Naiza Diamond Fight Night Part 2</title>
@@ -11134,11 +11134,11 @@
     <title lang="es">Golf Central</title>
     <desc lang="es">12-19-2026 - Season 2026, Episode 258</desc>
   </programme>
-  <programme start="20261220233000 -0400" stop="20261221003000 -0400" channel="ontvtonight-69022930-the-golf-channel">
+  <programme start="20261220233000 -0400" stop="20261221040000 -0400" channel="ontvtonight-69022930-the-golf-channel">
     <title lang="es">PGA Tour Champions Golf</title>
     <desc lang="es">PNC Championship Day 1</desc>
   </programme>
-  <programme start="20261220233000 -0400" stop="20261221040000 -0400" channel="ontvtonight-69022930-the-golf-channel">
+  <programme start="20261220233000 -0400" stop="20261221003000 -0400" channel="ontvtonight-69022930-the-golf-channel">
     <title lang="es">PGA Tour Champions Golf</title>
     <desc lang="es">PNC Championship Day 1</desc>
   </programme>
@@ -11568,10 +11568,10 @@
   <programme start="20261220160000 -0400" stop="20261220180000 -0400" channel="ontvtonight-69034742-wmei-puerto-rico">
     <title lang="es">Mary Christmas (2002)</title>
   </programme>
-  <programme start="20261220180000 -0400" stop="20261221050000 -0400" channel="ontvtonight-69034742-wmei-puerto-rico">
+  <programme start="20261220180000 -0400" stop="20261220190000 -0400" channel="ontvtonight-69034742-wmei-puerto-rico">
     <title lang="es">Off-Air</title>
   </programme>
-  <programme start="20261220180000 -0400" stop="20261220190000 -0400" channel="ontvtonight-69034742-wmei-puerto-rico">
+  <programme start="20261220180000 -0400" stop="20261221050000 -0400" channel="ontvtonight-69034742-wmei-puerto-rico">
     <title lang="es">Off-Air</title>
   </programme>
   <programme start="20261221050000 -0400" stop="20261221060000 -0400" channel="ontvtonight-69034742-wmei-puerto-rico">
@@ -12236,60 +12236,60 @@
     <desc lang="es">23206 - Season 22, Episode 251</desc>
   </programme>
   <programme start="20261219040000 -0400" stop="20261219050000 -0400" channel="ontvtonight-69046977-bravo-east">
-    <title lang="es">The Real Housewives of New Jersey</title>
-    <desc lang="es">One Flew Over the Chicken&amp;#039;s Nest - Season 6, Episode 5</desc>
-  </programme>
-  <programme start="20261219040000 -0400" stop="20261219050000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">Below Deck</title>
     <desc lang="es">Premature Evacuation - Season 8, Episode 16</desc>
   </programme>
-  <programme start="20261219050000 -0400" stop="20261219060000 -0400" channel="ontvtonight-69046977-bravo-east">
-    <title lang="es">The Real Housewives of Beverly Hills</title>
-    <desc lang="es">Unmasking The Truth - Season 15, Episode 14</desc>
+  <programme start="20261219040000 -0400" stop="20261219050000 -0400" channel="ontvtonight-69046977-bravo-east">
+    <title lang="es">The Real Housewives of New Jersey</title>
+    <desc lang="es">One Flew Over the Chicken&amp;#039;s Nest - Season 6, Episode 5</desc>
   </programme>
   <programme start="20261219050000 -0400" stop="20261219060000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">Below Deck</title>
     <desc lang="es">One Step Closer to World Domination - Season 9, Episode 1</desc>
   </programme>
-  <programme start="20261219060000 -0400" stop="20261219070000 -0400" channel="ontvtonight-69046977-bravo-east">
+  <programme start="20261219050000 -0400" stop="20261219060000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives of Beverly Hills</title>
-    <desc lang="es">Stranded Under The Tuscan Sun - Season 15, Episode 15</desc>
+    <desc lang="es">Unmasking The Truth - Season 15, Episode 14</desc>
   </programme>
   <programme start="20261219060000 -0400" stop="20261219070000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives of New Jersey</title>
     <desc lang="es">Garden State of Emergency - Season 5, Episode 1</desc>
   </programme>
-  <programme start="20261219070000 -0400" stop="20261219080000 -0400" channel="ontvtonight-69046977-bravo-east">
+  <programme start="20261219060000 -0400" stop="20261219070000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives of Beverly Hills</title>
-    <desc lang="es">The Last Supper - Season 15, Episode 17</desc>
+    <desc lang="es">Stranded Under The Tuscan Sun - Season 15, Episode 15</desc>
   </programme>
   <programme start="20261219070000 -0400" stop="20261219080000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives of New Jersey</title>
     <desc lang="es">A Manzo of Her Word - Season 5, Episode 2</desc>
   </programme>
-  <programme start="20261219080000 -0400" stop="20261219090000 -0400" channel="ontvtonight-69046977-bravo-east">
+  <programme start="20261219070000 -0400" stop="20261219080000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives of Beverly Hills</title>
-    <desc lang="es">Drama On The Dance Floor - Season 15, Episode 18</desc>
+    <desc lang="es">The Last Supper - Season 15, Episode 17</desc>
   </programme>
   <programme start="20261219080000 -0400" stop="20261219090000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives of New Jersey</title>
     <desc lang="es">It&amp;#039;s My Party and I&amp;#039;ll Fight If I Want To - Season 5, Episode 3</desc>
   </programme>
-  <programme start="20261219090000 -0400" stop="20261219100000 -0400" channel="ontvtonight-69046977-bravo-east">
+  <programme start="20261219080000 -0400" stop="20261219090000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives of Beverly Hills</title>
-    <desc lang="es">Closing Chapters - Season 15, Episode 28</desc>
+    <desc lang="es">Drama On The Dance Floor - Season 15, Episode 18</desc>
   </programme>
   <programme start="20261219090000 -0400" stop="20261219100000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives of New Jersey</title>
     <desc lang="es">Gym Rats - Season 5, Episode 4</desc>
   </programme>
-  <programme start="20261219100000 -0400" stop="20261219103000 -0400" channel="ontvtonight-69046977-bravo-east">
-    <title lang="es">Extra Mile Club</title>
-    <desc lang="es">Extra Mile Club: Belgium Pt. 1</desc>
+  <programme start="20261219090000 -0400" stop="20261219100000 -0400" channel="ontvtonight-69046977-bravo-east">
+    <title lang="es">The Real Housewives of Beverly Hills</title>
+    <desc lang="es">Closing Chapters - Season 15, Episode 28</desc>
   </programme>
   <programme start="20261219100000 -0400" stop="20261219110000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives of New Jersey</title>
     <desc lang="es">Everything Is Coming Up Rosie - Season 5, Episode 5</desc>
+  </programme>
+  <programme start="20261219100000 -0400" stop="20261219103000 -0400" channel="ontvtonight-69046977-bravo-east">
+    <title lang="es">Extra Mile Club</title>
+    <desc lang="es">Extra Mile Club: Belgium Pt. 1</desc>
   </programme>
   <programme start="20261219103000 -0400" stop="20261219110000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">Extra Mile Club</title>
@@ -12297,107 +12297,107 @@
   </programme>
   <programme start="20261219110000 -0400" stop="20261219120000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives of New Jersey</title>
-    <desc lang="es">The Family Business - Season 6, Episode 6</desc>
+    <desc lang="es">Drinking With the Enemy - Season 5, Episode 6</desc>
   </programme>
   <programme start="20261219110000 -0400" stop="20261219120000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives of New Jersey</title>
-    <desc lang="es">Drinking With the Enemy - Season 5, Episode 6</desc>
-  </programme>
-  <programme start="20261219120000 -0400" stop="20261219130000 -0400" channel="ontvtonight-69046977-bravo-east">
-    <title lang="es">The Real Housewives of New Jersey</title>
-    <desc lang="es">Roses Are Red, Dina Is Blue - Season 6, Episode 7</desc>
+    <desc lang="es">The Family Business - Season 6, Episode 6</desc>
   </programme>
   <programme start="20261219120000 -0400" stop="20261219130000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives of New Jersey</title>
     <desc lang="es">When Joes Collide - Season 5, Episode 7</desc>
   </programme>
-  <programme start="20261219130000 -0400" stop="20261219140000 -0400" channel="ontvtonight-69046977-bravo-east">
+  <programme start="20261219120000 -0400" stop="20261219130000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives of New Jersey</title>
-    <desc lang="es">Guilt Trip - Season 6, Episode 8</desc>
+    <desc lang="es">Roses Are Red, Dina Is Blue - Season 6, Episode 7</desc>
   </programme>
   <programme start="20261219130000 -0400" stop="20261219140000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives of New Jersey</title>
     <desc lang="es">Scum One, Scum All - Season 5, Episode 8</desc>
   </programme>
-  <programme start="20261219140000 -0400" stop="20261219150000 -0400" channel="ontvtonight-69046977-bravo-east">
+  <programme start="20261219130000 -0400" stop="20261219140000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives of New Jersey</title>
-    <desc lang="es">There Will Be Bloodwork - Season 6, Episode 9</desc>
+    <desc lang="es">Guilt Trip - Season 6, Episode 8</desc>
   </programme>
   <programme start="20261219140000 -0400" stop="20261219150000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives of New Jersey</title>
     <desc lang="es">On Thin Giud-Ice - Season 5, Episode 9</desc>
   </programme>
-  <programme start="20261219150000 -0400" stop="20261219160000 -0400" channel="ontvtonight-69046977-bravo-east">
+  <programme start="20261219140000 -0400" stop="20261219150000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives of New Jersey</title>
-    <desc lang="es">The Day of Jacqueline - Season 6, Episode 10</desc>
+    <desc lang="es">There Will Be Bloodwork - Season 6, Episode 9</desc>
   </programme>
   <programme start="20261219150000 -0400" stop="20261219160000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives of New Jersey</title>
     <desc lang="es">Best Frenemies Forever - Season 5, Episode 10</desc>
   </programme>
-  <programme start="20261219160000 -0400" stop="20261219170000 -0400" channel="ontvtonight-69046977-bravo-east">
+  <programme start="20261219150000 -0400" stop="20261219160000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives of New Jersey</title>
-    <desc lang="es">Gators and Haters - Season 6, Episode 11</desc>
+    <desc lang="es">The Day of Jacqueline - Season 6, Episode 10</desc>
   </programme>
   <programme start="20261219160000 -0400" stop="20261219170000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives of New Jersey</title>
     <desc lang="es">Children of the Scorned - Season 5, Episode 11</desc>
   </programme>
-  <programme start="20261219170000 -0400" stop="20261219180000 -0400" channel="ontvtonight-69046977-bravo-east">
+  <programme start="20261219160000 -0400" stop="20261219170000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives of New Jersey</title>
-    <desc lang="es">Pack Your Bags and Get Out! - Season 6, Episode 12</desc>
+    <desc lang="es">Gators and Haters - Season 6, Episode 11</desc>
   </programme>
   <programme start="20261219170000 -0400" stop="20261219180000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives of New Jersey</title>
     <desc lang="es">Hair-Binger of Doom - Season 5, Episode 12</desc>
   </programme>
-  <programme start="20261219180000 -0400" stop="20261219190000 -0400" channel="ontvtonight-69046977-bravo-east">
+  <programme start="20261219170000 -0400" stop="20261219180000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives of New Jersey</title>
-    <desc lang="es">Sorry, Not Sorry - Season 6, Episode 13</desc>
+    <desc lang="es">Pack Your Bags and Get Out! - Season 6, Episode 12</desc>
   </programme>
   <programme start="20261219180000 -0400" stop="20261219190000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives of New Jersey</title>
     <desc lang="es">Spaghetti Western &amp;amp; Meatballs - Season 5, Episode 13</desc>
   </programme>
-  <programme start="20261219190000 -0400" stop="20261219200000 -0400" channel="ontvtonight-69046977-bravo-east">
+  <programme start="20261219180000 -0400" stop="20261219190000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives of New Jersey</title>
-    <desc lang="es">Judgment Day - Season 6, Episode 14</desc>
+    <desc lang="es">Sorry, Not Sorry - Season 6, Episode 13</desc>
   </programme>
   <programme start="20261219190000 -0400" stop="20261219200000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives of New Jersey</title>
     <desc lang="es">Horse Whisper to a Scream - Season 5, Episode 14</desc>
   </programme>
-  <programme start="20261219200000 -0400" stop="20261219210000 -0400" channel="ontvtonight-69046977-bravo-east">
-    <title lang="es">Southern Charm</title>
-    <desc lang="es">Grey Area Gardens - Season 12, Episode 1</desc>
+  <programme start="20261219190000 -0400" stop="20261219200000 -0400" channel="ontvtonight-69046977-bravo-east">
+    <title lang="es">The Real Housewives of New Jersey</title>
+    <desc lang="es">Judgment Day - Season 6, Episode 14</desc>
   </programme>
   <programme start="20261219200000 -0400" stop="20261219210000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives of New Jersey</title>
     <desc lang="es">Zen Things I Hate About You - Season 5, Episode 15</desc>
   </programme>
-  <programme start="20261219210000 -0400" stop="20261219220000 -0400" channel="ontvtonight-69046977-bravo-east">
+  <programme start="20261219200000 -0400" stop="20261219210000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">Southern Charm</title>
-    <desc lang="es">Battle of Whits - Season 12, Episode 2</desc>
+    <desc lang="es">Grey Area Gardens - Season 12, Episode 1</desc>
   </programme>
   <programme start="20261219210000 -0400" stop="20261219220000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives of New Jersey</title>
     <desc lang="es">The Blonde Drops a Bombshell - Season 5, Episode 16</desc>
   </programme>
-  <programme start="20261219220000 -0400" stop="20261219230000 -0400" channel="ontvtonight-69046977-bravo-east">
+  <programme start="20261219210000 -0400" stop="20261219220000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">Southern Charm</title>
-    <desc lang="es">No Bunny Business - Season 12, Episode 3</desc>
+    <desc lang="es">Battle of Whits - Season 12, Episode 2</desc>
   </programme>
   <programme start="20261219220000 -0400" stop="20261219230000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives of New Jersey</title>
     <desc lang="es">Hair We Go Again - Season 5, Episode 17</desc>
   </programme>
-  <programme start="20261219230000 -0400" stop="20261220000000 -0400" channel="ontvtonight-69046977-bravo-east">
+  <programme start="20261219220000 -0400" stop="20261219230000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">Southern Charm</title>
-    <desc lang="es">A Historic Divide</desc>
+    <desc lang="es">No Bunny Business - Season 12, Episode 3</desc>
   </programme>
   <programme start="20261219230000 -0400" stop="20261220000000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives of New Jersey</title>
     <desc lang="es">Salon, Farewell - Season 5, Episode 18</desc>
+  </programme>
+  <programme start="20261219230000 -0400" stop="20261220000000 -0400" channel="ontvtonight-69046977-bravo-east">
+    <title lang="es">Southern Charm</title>
+    <desc lang="es">A Historic Divide</desc>
   </programme>
   <programme start="20261220000000 -0400" stop="20261220010000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">Southern Charm</title>
@@ -12648,11 +12648,11 @@
     <title lang="es">Crime in Progress</title>
     <desc lang="es">The Roommate Killer - Season 1, Episode 2</desc>
   </programme>
-  <programme start="20261219230400 -0400" stop="20261220000300 -0400" channel="ontvtonight-69047068-ae-network-east">
+  <programme start="20261219230400 -0400" stop="20261220000400 -0400" channel="ontvtonight-69047068-ae-network-east">
     <title lang="es">Crime in Progress</title>
     <desc lang="es">The Standoff - Season 1, Episode 9</desc>
   </programme>
-  <programme start="20261219230400 -0400" stop="20261220000400 -0400" channel="ontvtonight-69047068-ae-network-east">
+  <programme start="20261219230400 -0400" stop="20261220000300 -0400" channel="ontvtonight-69047068-ae-network-east">
     <title lang="es">Crime in Progress</title>
     <desc lang="es">The Standoff - Season 1, Episode 9</desc>
   </programme>
@@ -14252,10 +14252,10 @@
   <programme start="20261220200000 -0400" stop="20261220221500 -0400" channel="ontvtonight-69023635-turner-classic-movies">
     <title lang="es">It Happened on Fifth Avenue (1947)</title>
   </programme>
-  <programme start="20261220221500 -0400" stop="20261221001500 -0400" channel="ontvtonight-69023635-turner-classic-movies">
+  <programme start="20261220221500 -0400" stop="20261220231500 -0400" channel="ontvtonight-69023635-turner-classic-movies">
     <title lang="es">The Man Who Came to Dinner (1942)</title>
   </programme>
-  <programme start="20261220221500 -0400" stop="20261220231500 -0400" channel="ontvtonight-69023635-turner-classic-movies">
+  <programme start="20261220221500 -0400" stop="20261221001500 -0400" channel="ontvtonight-69023635-turner-classic-movies">
     <title lang="es">The Man Who Came to Dinner (1942)</title>
   </programme>
   <programme start="20261221001500 -0400" stop="20261221021500 -0400" channel="ontvtonight-69023635-turner-classic-movies">
@@ -20543,11 +20543,11 @@
     <title lang="es">Topo Gigio</title>
     <desc lang="es">Representante de los estudiantes - Season 1, Episode 23</desc>
   </programme>
-  <programme start="20261220234500 -0400" stop="20261221000700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261220234500 -0400" stop="20261221004500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">100% Lobo: La leyenda del anillo lunar</title>
     <desc lang="es">Lobópolis - Season 2, Episode 13</desc>
   </programme>
-  <programme start="20261220234500 -0400" stop="20261221004500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261220234500 -0400" stop="20261221000700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">100% Lobo: La leyenda del anillo lunar</title>
     <desc lang="es">Lobópolis - Season 2, Episode 13</desc>
   </programme>
@@ -27156,10 +27156,10 @@
   <programme start="20261219212500 -0400" stop="20261219230000 -0400" channel="ontvtonight-69033244-cine-latino-us">
     <title lang="es">Welcome to Tijuana</title>
   </programme>
-  <programme start="20261219230000 -0400" stop="20261220004500 -0400" channel="ontvtonight-69033244-cine-latino-us">
+  <programme start="20261219230000 -0400" stop="20261220000000 -0400" channel="ontvtonight-69033244-cine-latino-us">
     <title lang="es">Cártel chilango</title>
   </programme>
-  <programme start="20261219230000 -0400" stop="20261220000000 -0400" channel="ontvtonight-69033244-cine-latino-us">
+  <programme start="20261219230000 -0400" stop="20261220004500 -0400" channel="ontvtonight-69033244-cine-latino-us">
     <title lang="es">Cártel chilango</title>
   </programme>
   <programme start="20261220004500 -0400" stop="20261220023000 -0400" channel="ontvtonight-69033244-cine-latino-us">
@@ -27204,10 +27204,10 @@
   <programme start="20261220210000 -0400" stop="20261220225500 -0400" channel="ontvtonight-69033244-cine-latino-us">
     <title lang="es">Del otro Lado del Puente</title>
   </programme>
-  <programme start="20261220225500 -0400" stop="20261221004000 -0400" channel="ontvtonight-69033244-cine-latino-us">
+  <programme start="20261220225500 -0400" stop="20261220235500 -0400" channel="ontvtonight-69033244-cine-latino-us">
     <title lang="es">Se los chupó el diablo</title>
   </programme>
-  <programme start="20261220225500 -0400" stop="20261220235500 -0400" channel="ontvtonight-69033244-cine-latino-us">
+  <programme start="20261220225500 -0400" stop="20261221004000 -0400" channel="ontvtonight-69033244-cine-latino-us">
     <title lang="es">Se los chupó el diablo</title>
   </programme>
   <programme start="20261221004000 -0400" stop="20261221022000 -0400" channel="ontvtonight-69033244-cine-latino-us">
