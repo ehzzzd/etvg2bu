@@ -395,11 +395,11 @@
   </programme>
   <programme start="20261230003000 -0400" stop="20261230013000 -0400" channel="ontvtonight-69042657-wkaq-telemundo-puerto-rico">
     <title lang="es">En casa con Telemundo</title>
-    <desc lang="es">12-29-2026 -2 - Season 2026, Episode 460</desc>
+    <desc lang="es">Sanar las diferencias - Season 2026, Episode 460</desc>
   </programme>
   <programme start="20261230013000 -0400" stop="20261230023000 -0400" channel="ontvtonight-69042657-wkaq-telemundo-puerto-rico">
     <title lang="es">En casa con Telemundo</title>
-    <desc lang="es">12-29-2026 -2 - Season 2026, Episode 460</desc>
+    <desc lang="es">Sanar las diferencias - Season 2026, Episode 460</desc>
   </programme>
   <programme start="20261230023000 -0400" stop="20261230040000 -0400" channel="ontvtonight-69042657-wkaq-telemundo-puerto-rico">
     <title lang="es">Alexandra a las 12</title>
@@ -439,6 +439,7 @@
   </programme>
   <programme start="20261230200000 -0400" stop="20261230220000 -0400" channel="ontvtonight-69042657-wkaq-telemundo-puerto-rico">
     <title lang="es">Exatlón Estados Unidos</title>
+    <desc lang="es">Entre emociones y celebraciones</desc>
   </programme>
   <programme start="20261230220000 -0400" stop="20261230223000 -0400" channel="ontvtonight-69042657-wkaq-telemundo-puerto-rico">
     <title lang="es">Telenoticias</title>
@@ -449,6 +450,7 @@
   </programme>
   <programme start="20261230233000 -0400" stop="20261231003000 -0400" channel="ontvtonight-69042657-wkaq-telemundo-puerto-rico">
     <title lang="es">Sin senos sí hay paraíso</title>
+    <desc lang="es">Alianzas y traiciones</desc>
   </programme>
   <programme start="20261231003000 -0400" stop="20261231013000 -0400" channel="ontvtonight-69042657-wkaq-telemundo-puerto-rico">
     <title lang="es">En casa con Telemundo</title>
@@ -503,10 +505,10 @@
   <programme start="20261231220000 -0400" stop="20270101003000 -0400" channel="ontvtonight-69042657-wkaq-telemundo-puerto-rico">
     <title lang="es">La Bienvenida al 2027</title>
   </programme>
-  <programme start="20270101003000 -0400" stop="20270101013000 -0400" channel="ontvtonight-69042657-wkaq-telemundo-puerto-rico">
+  <programme start="20270101003000 -0400" stop="20270101023000 -0400" channel="ontvtonight-69042657-wkaq-telemundo-puerto-rico">
     <title lang="es">Despedida del 2026 Telemundo</title>
   </programme>
-  <programme start="20270101003000 -0400" stop="20270101023000 -0400" channel="ontvtonight-69042657-wkaq-telemundo-puerto-rico">
+  <programme start="20270101003000 -0400" stop="20270101013000 -0400" channel="ontvtonight-69042657-wkaq-telemundo-puerto-rico">
     <title lang="es">Despedida del 2026 Telemundo</title>
   </programme>
   <programme start="20270101023000 -0400" stop="20270101033000 -0400" channel="ontvtonight-69042657-wkaq-telemundo-puerto-rico">
@@ -1461,7 +1463,8 @@
     <title lang="es">Travesías con sabor</title>
   </programme>
   <programme start="20261230033000 -0400" stop="20261230043000 -0400" channel="ontvtonight-69042646-wipr">
-    <title lang="es">Barrios el Bailao de Julia y Berto</title>
+    <title lang="es">Barrios</title>
+    <desc lang="es">El bailao de Julia y Berto</desc>
   </programme>
   <programme start="20261230043000 -0400" stop="20261230050000 -0400" channel="ontvtonight-69042646-wipr">
     <title lang="es">Visión Futuro</title>
@@ -1482,6 +1485,7 @@
   </programme>
   <programme start="20261230080000 -0400" stop="20261230090000 -0400" channel="ontvtonight-69042646-wipr">
     <title lang="es">Navidad con sabor a la montaña</title>
+    <desc lang="es">Comerío 2023</desc>
   </programme>
   <programme start="20261230090000 -0400" stop="20261230103000 -0400" channel="ontvtonight-69042646-wipr">
     <title lang="es">Un buen dia</title>
@@ -1494,7 +1498,8 @@
     <title lang="es">En forma</title>
   </programme>
   <programme start="20261230113000 -0400" stop="20261230120000 -0400" channel="ontvtonight-69042646-wipr">
-    <title lang="es">Notiseis</title>
+    <title lang="es">Notiseis especial</title>
+    <desc lang="es">Seguridad en navidad</desc>
   </programme>
   <programme start="20261230120000 -0400" stop="20261230123000 -0400" channel="ontvtonight-69042646-wipr">
     <title lang="es">Travesías con sabor</title>
@@ -1508,7 +1513,7 @@
     <title lang="es">Visión Futuro</title>
   </programme>
   <programme start="20261230140000 -0400" stop="20261230150000 -0400" channel="ontvtonight-69042646-wipr">
-    <title lang="es">Central Noticias Republica Dominicana</title>
+    <title lang="es">Central 4 noticias - República Dominicana</title>
   </programme>
   <programme start="20261230150000 -0400" stop="20261230153000 -0400" channel="ontvtonight-69042646-wipr">
     <title lang="es">NCC Salud</title>
@@ -1525,27 +1530,33 @@
   </programme>
   <programme start="20261230180000 -0400" stop="20261230183000 -0400" channel="ontvtonight-69042646-wipr">
     <title lang="es">NCC reporte climático</title>
+    <desc lang="es">Bosques del mar: cultivo de macroalgas y justicia social</desc>
   </programme>
   <programme start="20261230183000 -0400" stop="20261230190000 -0400" channel="ontvtonight-69042646-wipr">
-    <title lang="es">Notiseis</title>
+    <title lang="es">Notiseis especial</title>
+    <desc lang="es">Seguridad en navidad</desc>
   </programme>
   <programme start="20261230190000 -0400" stop="20261230200000 -0400" channel="ontvtonight-69042646-wipr">
-    <title lang="es">Navidad en Naranjito - José Raúl Marrero y Cantores de Bayamón</title>
+    <title lang="es">Navidad en Naranjito</title>
+    <desc lang="es">Cantores de Bayamón</desc>
   </programme>
   <programme start="20261230200000 -0400" stop="20261230210000 -0400" channel="ontvtonight-69042646-wipr">
     <title lang="es">Mi parranda es tradición</title>
+    <desc lang="es">Comerío 2024</desc>
   </programme>
   <programme start="20261230210000 -0400" stop="20261230220000 -0400" channel="ontvtonight-69042646-wipr">
-    <title lang="es">Parrandeando y cocinando con los Cantores de Bayamón</title>
+    <title lang="es">Parrandeando y cocinando</title>
   </programme>
   <programme start="20261230220000 -0400" stop="20261230223000 -0400" channel="ontvtonight-69042646-wipr">
-    <title lang="es">Notiseis</title>
+    <title lang="es">Notiseis especial</title>
+    <desc lang="es">Seguridad en navidad</desc>
   </programme>
   <programme start="20261230223000 -0400" stop="20261230230000 -0400" channel="ontvtonight-69042646-wipr">
     <title lang="es">NCC reporte climático</title>
+    <desc lang="es">Bosques del mar: cultivo de macroalgas y justicia social</desc>
   </programme>
   <programme start="20261230230000 -0400" stop="20261231000000 -0400" channel="ontvtonight-69042646-wipr">
-    <title lang="es">Central Noticias Republica Dominicana</title>
+    <title lang="es">Central 4 noticias - República Dominicana</title>
   </programme>
   <programme start="20261231000000 -0400" stop="20261231003000 -0400" channel="ontvtonight-69042646-wipr">
     <title lang="es">Prohibido olvidar</title>
@@ -1564,9 +1575,12 @@
     <title lang="es">Travesías con sabor</title>
     <desc lang="es">- Season 1, Episode 2</desc>
   </programme>
-  <programme start="20261231033000 -0400" stop="20261231050000 -0400" channel="ontvtonight-69042646-wipr">
+  <programme start="20261231033000 -0400" stop="20261231043000 -0400" channel="ontvtonight-69042646-wipr">
     <title lang="es">Verídico</title>
     <desc lang="es">Nicole Muñiz</desc>
+  </programme>
+  <programme start="20261231043000 -0400" stop="20261231050000 -0400" channel="ontvtonight-69042646-wipr">
+    <title lang="es">Visión Futuro</title>
   </programme>
   <programme start="20261231050000 -0400" stop="20261231063000 -0400" channel="ontvtonight-69042646-wipr">
     <title lang="es">Pequeños en acción</title>
@@ -1583,17 +1597,18 @@
     <title lang="es">Animaleando</title>
   </programme>
   <programme start="20261231080000 -0400" stop="20261231090000 -0400" channel="ontvtonight-69042646-wipr">
-    <title lang="es">Parrandeando y cocinando con los Cantores de Bayamón</title>
+    <title lang="es">Parrandeando y cocinando</title>
   </programme>
   <programme start="20261231090000 -0400" stop="20261231103000 -0400" channel="ontvtonight-69042646-wipr">
     <title lang="es">Un buen dia</title>
     <desc lang="es">Fin de año</desc>
   </programme>
   <programme start="20261231103000 -0400" stop="20261231113000 -0400" channel="ontvtonight-69042646-wipr">
-    <title lang="es">Así es mi navidad herminio de Jesús</title>
+    <title lang="es">Así es mi navidad</title>
   </programme>
   <programme start="20261231113000 -0400" stop="20261231120000 -0400" channel="ontvtonight-69042646-wipr">
-    <title lang="es">Notiseis</title>
+    <title lang="es">Notiseis especial</title>
+    <desc lang="es">Seguridad en navidad</desc>
   </programme>
   <programme start="20261231120000 -0400" stop="20261231133000 -0400" channel="ontvtonight-69042646-wipr">
     <title lang="es">Así suena mi Navidad</title>
@@ -1612,29 +1627,31 @@
     <title lang="es">Navidad sinfónica con Herminio de Jesús</title>
   </programme>
   <programme start="20261231183000 -0400" stop="20261231190000 -0400" channel="ontvtonight-69042646-wipr">
-    <title lang="es">Notiseis</title>
+    <title lang="es">Notiseis especial</title>
+    <desc lang="es">Seguridad en navidad</desc>
   </programme>
   <programme start="20261231190000 -0400" stop="20261231200000 -0400" channel="ontvtonight-69042646-wipr">
-    <title lang="es">Especial Banco popular reflejos de mi país</title>
+    <title lang="es">Especial - Banco Popular</title>
     <desc lang="es">Reflejos de mi país</desc>
   </programme>
   <programme start="20261231200000 -0400" stop="20261231210000 -0400" channel="ontvtonight-69042646-wipr">
     <title lang="es">Celebrando el nacimiento</title>
+    <desc lang="es">Comerío 2025</desc>
   </programme>
   <programme start="20261231210000 -0400" stop="20270101003000 -0400" channel="ontvtonight-69042646-wipr">
     <title lang="es">Despedida de año 2026</title>
-    <desc lang="es">The Sounds of Puerto Rico New Year&amp;#039;s Eve en Directo desde San Germán</desc>
-  </programme>
-  <programme start="20270101003000 -0400" stop="20270101013000 -0400" channel="ontvtonight-69042646-wipr">
-    <title lang="es">Un buen dia</title>
-    <desc lang="es">Fin de año</desc>
+    <desc lang="es">The Sounds of Puerto Rico New Year&amp;#039;s Eve, desde San Germán</desc>
   </programme>
   <programme start="20270101003000 -0400" stop="20270101020000 -0400" channel="ontvtonight-69042646-wipr">
     <title lang="es">Un buen dia</title>
     <desc lang="es">Fin de año</desc>
   </programme>
+  <programme start="20270101003000 -0400" stop="20270101013000 -0400" channel="ontvtonight-69042646-wipr">
+    <title lang="es">Un buen dia</title>
+    <desc lang="es">Fin de año</desc>
+  </programme>
   <programme start="20270101020000 -0400" stop="20270101030000 -0400" channel="ontvtonight-69042646-wipr">
-    <title lang="es">Parrandeando y cocinando con los Cantores de Bayamón</title>
+    <title lang="es">Parrandeando y cocinando</title>
   </programme>
   <programme start="20270101030000 -0400" stop="20270101033000 -0400" channel="ontvtonight-69042646-wipr">
     <title lang="es">Travesías con sabor</title>
@@ -1671,6 +1688,7 @@
   </programme>
   <programme start="20270101150000 -0400" stop="20270101160000 -0400" channel="ontvtonight-69042646-wipr">
     <title lang="es">Un regalo de comerío para Puerto Rico</title>
+    <desc lang="es">Comerío 2022</desc>
   </programme>
   <programme start="20270101160000 -0400" stop="20270101173000 -0400" channel="ontvtonight-69042646-wipr">
     <title lang="es">La Guagua Aérea</title>
@@ -1679,10 +1697,10 @@
     <title lang="es">Regalo de Navidad con Richie Ray y Bobby Cruz</title>
   </programme>
   <programme start="20270101180000 -0400" stop="20270101200000 -0400" channel="ontvtonight-69042646-wipr">
-    <title lang="es">Puerto Rico es una fiesta</title>
+    <title lang="es">Segreles XXX</title>
   </programme>
   <programme start="20270101200000 -0400" stop="20270101220000 -0400" channel="ontvtonight-69042646-wipr">
-    <title lang="es">Segreles XXX</title>
+    <title lang="es">Navidad sinfónica con Herminio de Jesús</title>
   </programme>
   <programme start="20270101220000 -0400" stop="20270102000000 -0400" channel="ontvtonight-69042646-wipr">
     <title lang="es">Bienvenido Don Goyito</title>
@@ -2138,7 +2156,7 @@
     <title lang="es">Angelus</title>
   </programme>
   <programme start="20270102063000 -0400" stop="20270102074500 -0400" channel="ontvtonight-69023927-caracol-tv-internacional">
-    <title lang="es">Misa solemnidad de María Santísima, madre de Dios</title>
+    <title lang="es">Santa misa de la solemnidad de María santísima madre de Dios</title>
   </programme>
   <programme start="20270102074500 -0400" stop="20270102094500 -0400" channel="ontvtonight-69023927-caracol-tv-internacional">
     <title lang="es">La pena máxima</title>
@@ -2844,10 +2862,10 @@
   <programme start="20261231233000 -0400" stop="20270101000000 -0400" channel="ontvtonight-69042740-wtcv-daystar-espanol">
     <title lang="es">Impactando las Naciones</title>
   </programme>
-  <programme start="20270101000000 -0400" stop="20270101020000 -0400" channel="ontvtonight-69042740-wtcv-daystar-espanol">
+  <programme start="20270101000000 -0400" stop="20270101010000 -0400" channel="ontvtonight-69042740-wtcv-daystar-espanol">
     <title lang="es">Miel San Marcos Vigilia 27</title>
   </programme>
-  <programme start="20270101000000 -0400" stop="20270101010000 -0400" channel="ontvtonight-69042740-wtcv-daystar-espanol">
+  <programme start="20270101000000 -0400" stop="20270101020000 -0400" channel="ontvtonight-69042740-wtcv-daystar-espanol">
     <title lang="es">Miel San Marcos Vigilia 27</title>
   </programme>
   <programme start="20270101020000 -0400" stop="20270101030000 -0400" channel="ontvtonight-69042740-wtcv-daystar-espanol">
@@ -3467,10 +3485,10 @@
   <programme start="20270101215800 -0400" stop="20270101223000 -0400" channel="ontvtonight-69043310-wnbc">
     <title lang="es">News 4 New York at 11</title>
   </programme>
-  <programme start="20270101223000 -0400" stop="20270101233000 -0400" channel="ontvtonight-69043310-wnbc">
+  <programme start="20270101223000 -0400" stop="20270102003000 -0400" channel="ontvtonight-69043310-wnbc">
     <title lang="es">A Toast to 2026!</title>
   </programme>
-  <programme start="20270101223000 -0400" stop="20270102003000 -0400" channel="ontvtonight-69043310-wnbc">
+  <programme start="20270101223000 -0400" stop="20270101233000 -0400" channel="ontvtonight-69043310-wnbc">
     <title lang="es">A Toast to 2026!</title>
   </programme>
   <programme start="20270102003000 -0400" stop="20270102013000 -0400" channel="ontvtonight-69043310-wnbc">
@@ -3565,6 +3583,7 @@
   </programme>
   <programme start="20270102210100 -0400" stop="20270102230000 -0400" channel="ontvtonight-69043310-wnbc">
     <title lang="es">Dateline NBC</title>
+    <desc lang="es">Murder in Minot - Season 33, Episode 32</desc>
   </programme>
   <programme start="20270102230000 -0400" stop="20270102233500 -0400" channel="ontvtonight-69043310-wnbc">
     <title lang="es">News 4 New York at 11</title>
@@ -3765,11 +3784,11 @@
     <title lang="es">Dick Clark&amp;#039;s New Year&amp;#039;s Rockin&amp;#039; Eve with Ryan Seacrest 2027</title>
     <desc lang="es">Dick Clark&amp;#039;s Primetime New Year&amp;#039;s Rockin&amp;#039; Eve with Ryan Seacrest 2027 – Part 2 - Season 2026, Episode 2</desc>
   </programme>
-  <programme start="20270101003000 -0400" stop="20270101013000 -0400" channel="ontvtonight-69033222-abc-5-puerto-rico-hdtv">
+  <programme start="20270101003000 -0400" stop="20270101012900 -0400" channel="ontvtonight-69033222-abc-5-puerto-rico-hdtv">
     <title lang="es">Dick Clark&amp;#039;s New Year&amp;#039;s Rockin&amp;#039; Eve with Ryan Seacrest 2027</title>
     <desc lang="es">Dick Clark&amp;#039;s New Year&amp;#039;s Rockin&amp;#039; Eve with Ryan Seacrest 2027 – Part 1 - Season 2026, Episode 3</desc>
   </programme>
-  <programme start="20270101003000 -0400" stop="20270101012900 -0400" channel="ontvtonight-69033222-abc-5-puerto-rico-hdtv">
+  <programme start="20270101003000 -0400" stop="20270101013000 -0400" channel="ontvtonight-69033222-abc-5-puerto-rico-hdtv">
     <title lang="es">Dick Clark&amp;#039;s New Year&amp;#039;s Rockin&amp;#039; Eve with Ryan Seacrest 2027</title>
     <desc lang="es">Dick Clark&amp;#039;s New Year&amp;#039;s Rockin&amp;#039; Eve with Ryan Seacrest 2027 – Part 1 - Season 2026, Episode 3</desc>
   </programme>
@@ -3845,10 +3864,7 @@
     <title lang="es">Shifting Gears</title>
     <desc lang="es">Surprise - Season 2, Episode 13</desc>
   </programme>
-  <programme start="20270101220000 -0400" stop="20270101230000 -0400" channel="ontvtonight-69033222-abc-5-puerto-rico-hdtv">
-    <title lang="es">To Be Announced</title>
-  </programme>
-  <programme start="20270101230000 -0400" stop="20270102000000 -0400" channel="ontvtonight-69033222-abc-5-puerto-rico-hdtv">
+  <programme start="20270101220000 -0400" stop="20270102000000 -0400" channel="ontvtonight-69033222-abc-5-puerto-rico-hdtv">
     <title lang="es">20/20</title>
     <desc lang="es">Love. Honor. Betray - Season 47, Episode 19</desc>
   </programme>
@@ -3994,11 +4010,11 @@
   <programme start="20261231000000 -0400" stop="20261231003500 -0400" channel="ontvtonight-3561879181-wsee-puerto-rico">
     <title lang="es">OCTV News</title>
   </programme>
-  <programme start="20261231003500 -0400" stop="20261231010500 -0400" channel="ontvtonight-3561879181-wsee-puerto-rico">
+  <programme start="20261231003500 -0400" stop="20261231013500 -0400" channel="ontvtonight-3561879181-wsee-puerto-rico">
     <title lang="es">Comics Unleashed with Byron Allen</title>
     <desc lang="es">Butch Bradley; Isaac Witty; Gina Yashere; Dan Cummins</desc>
   </programme>
-  <programme start="20261231003500 -0400" stop="20261231013500 -0400" channel="ontvtonight-3561879181-wsee-puerto-rico">
+  <programme start="20261231003500 -0400" stop="20261231010500 -0400" channel="ontvtonight-3561879181-wsee-puerto-rico">
     <title lang="es">Comics Unleashed with Byron Allen</title>
     <desc lang="es">Butch Bradley; Isaac Witty; Gina Yashere; Dan Cummins</desc>
   </programme>
@@ -4478,8 +4494,7 @@
     <desc lang="es">30-12-2026 -2</desc>
   </programme>
   <programme start="20261231050000 -0400" stop="20261231060000 -0400" channel="ontvtonight-69047095-cable-news-network">
-    <title lang="es">CNN Headline Express</title>
-    <desc lang="es">31-12-2026</desc>
+    <title lang="es">All the Best All the Worst 2026</title>
   </programme>
   <programme start="20261231060000 -0400" stop="20261231070000 -0400" channel="ontvtonight-69047095-cable-news-network">
     <title lang="es">CNN This Morning</title>
@@ -5694,7 +5709,7 @@
     <title lang="es">Perspectivas con Mario González</title>
   </programme>
   <programme start="20261231060000 -0400" stop="20261231070000 -0400" channel="ontvtonight-69046973-cable-news-network-en-espanol-usa">
-    <title lang="es">CNN Negocios con Gabi Frias</title>
+    <title lang="es">CNN en Español</title>
   </programme>
   <programme start="20261231070000 -0400" stop="20261231080000 -0400" channel="ontvtonight-69046973-cable-news-network-en-espanol-usa">
     <title lang="es">Deportes CNN</title>
@@ -5708,11 +5723,8 @@
   <programme start="20261231100000 -0400" stop="20261231110000 -0400" channel="ontvtonight-69046973-cable-news-network-en-espanol-usa">
     <title lang="es">CNN América</title>
   </programme>
-  <programme start="20261231110000 -0400" stop="20261231120000 -0400" channel="ontvtonight-69046973-cable-news-network-en-espanol-usa">
-    <title lang="es">Conclusiones</title>
-  </programme>
-  <programme start="20261231120000 -0400" stop="20261231123000 -0400" channel="ontvtonight-69046973-cable-news-network-en-espanol-usa">
-    <title lang="es">Globo Economía</title>
+  <programme start="20261231110000 -0400" stop="20261231123000 -0400" channel="ontvtonight-69046973-cable-news-network-en-espanol-usa">
+    <title lang="es">CNN en Español</title>
   </programme>
   <programme start="20261231123000 -0400" stop="20261231130000 -0400" channel="ontvtonight-69046973-cable-news-network-en-espanol-usa">
     <title lang="es">En consulta con el Dr. Huerta</title>
@@ -5728,7 +5740,7 @@
     <title lang="es">Redacción con Gabriela Frias</title>
   </programme>
   <programme start="20261231160000 -0400" stop="20261231170000 -0400" channel="ontvtonight-69046973-cable-news-network-en-espanol-usa">
-    <title lang="es">Deportes CNN</title>
+    <title lang="es">CNN en Español</title>
   </programme>
   <programme start="20261231170000 -0400" stop="20261231180000 -0400" channel="ontvtonight-69046973-cable-news-network-en-espanol-usa">
     <title lang="es">Directo USA</title>
@@ -5758,7 +5770,7 @@
     <title lang="es">CNN Negocios con Gabi Frias</title>
   </programme>
   <programme start="20270101020000 -0400" stop="20270101030000 -0400" channel="ontvtonight-69046973-cable-news-network-en-espanol-usa">
-    <title lang="es">Conclusiones</title>
+    <title lang="es">CNN en Español</title>
   </programme>
   <programme start="20270101030000 -0400" stop="20270101040000 -0400" channel="ontvtonight-69046973-cable-news-network-en-espanol-usa">
     <title lang="es">Deportes CNN</title>
@@ -5857,10 +5869,10 @@
   <programme start="20261230230000 -0400" stop="20261231000000 -0400" channel="ontvtonight-376725991-wjpx-america-teve-puerto-rico">
     <title lang="es">Consultas con Cordero</title>
   </programme>
-  <programme start="20261231000000 -0400" stop="20261231010000 -0400" channel="ontvtonight-376725991-wjpx-america-teve-puerto-rico">
+  <programme start="20261231000000 -0400" stop="20261231080000 -0400" channel="ontvtonight-376725991-wjpx-america-teve-puerto-rico">
     <title lang="es">Fin de transmisión</title>
   </programme>
-  <programme start="20261231000000 -0400" stop="20261231080000 -0400" channel="ontvtonight-376725991-wjpx-america-teve-puerto-rico">
+  <programme start="20261231000000 -0400" stop="20261231010000 -0400" channel="ontvtonight-376725991-wjpx-america-teve-puerto-rico">
     <title lang="es">Fin de transmisión</title>
   </programme>
   <programme start="20261231080000 -0400" stop="20261231160000 -0400" channel="ontvtonight-376725991-wjpx-america-teve-puerto-rico">
@@ -6192,11 +6204,8 @@
     <title lang="es">Rizzoli &amp;amp; Isles</title>
     <desc lang="es">Burden of Proof - Season 5, Episode 12</desc>
   </programme>
-  <programme start="20261231040200 -0400" stop="20261231043200 -0400" channel="ontvtonight-69047159-lifetime-television-east">
-    <title lang="es">Paid Programming</title>
-  </programme>
-  <programme start="20261231043200 -0400" stop="20261231050200 -0400" channel="ontvtonight-69047159-lifetime-television-east">
-    <title lang="es">Paid Programming</title>
+  <programme start="20261231040200 -0400" stop="20261231050200 -0400" channel="ontvtonight-69047159-lifetime-television-east">
+    <title lang="es">Joint Relief Revolution</title>
   </programme>
   <programme start="20261231050200 -0400" stop="20261231053200 -0400" channel="ontvtonight-69047159-lifetime-television-east">
     <title lang="es">Paid Programming</title>
@@ -6277,11 +6286,11 @@
     <title lang="es">NCIS</title>
     <desc lang="es">Split Decision - Season 1, Episode 21</desc>
   </programme>
-  <programme start="20261231230300 -0400" stop="20270101000100 -0400" channel="ontvtonight-69047159-lifetime-television-east">
+  <programme start="20261231230300 -0400" stop="20270101000300 -0400" channel="ontvtonight-69047159-lifetime-television-east">
     <title lang="es">NCIS</title>
     <desc lang="es">The Weak Link - Season 1, Episode 22</desc>
   </programme>
-  <programme start="20261231230300 -0400" stop="20270101000300 -0400" channel="ontvtonight-69047159-lifetime-television-east">
+  <programme start="20261231230300 -0400" stop="20270101000100 -0400" channel="ontvtonight-69047159-lifetime-television-east">
     <title lang="es">NCIS</title>
     <desc lang="es">The Weak Link - Season 1, Episode 22</desc>
   </programme>
@@ -6771,10 +6780,10 @@
   <programme start="20261231200000 -0400" stop="20261231220000 -0400" channel="ontvtonight-69046853-lifetime-movies-east">
     <title lang="es">Killer in the Woods (2024)</title>
   </programme>
-  <programme start="20261231220000 -0400" stop="20270101000100 -0400" channel="ontvtonight-69046853-lifetime-movies-east">
+  <programme start="20261231220000 -0400" stop="20261231230000 -0400" channel="ontvtonight-69046853-lifetime-movies-east">
     <title lang="es">House of Chains (2022)</title>
   </programme>
-  <programme start="20261231220000 -0400" stop="20261231230000 -0400" channel="ontvtonight-69046853-lifetime-movies-east">
+  <programme start="20261231220000 -0400" stop="20270101000100 -0400" channel="ontvtonight-69046853-lifetime-movies-east">
     <title lang="es">House of Chains (2022)</title>
   </programme>
   <programme start="20270101000100 -0400" stop="20270101020100 -0400" channel="ontvtonight-69046853-lifetime-movies-east">
@@ -9042,7 +9051,7 @@
     <desc lang="es">2026 Best of SC Featured</desc>
   </programme>
   <programme start="20270101140000 -0400" stop="20270101150000 -0400" channel="ontvtonight-69047050-espn">
-    <title lang="es">ESPN Films</title>
+    <title lang="es">Super Bowl Selection Show</title>
   </programme>
   <programme start="20270101150000 -0400" stop="20270101160000 -0400" channel="ontvtonight-69047050-espn">
     <title lang="es">SportsCenter</title>
@@ -9164,20 +9173,20 @@
     <desc lang="es">12-30-2026 -9</desc>
   </programme>
   <programme start="20261230230000 -0400" stop="20261231000000 -0400" channel="ontvtonight-69047142-espn2">
-    <title lang="es">NFL Live</title>
-    <desc lang="es">12-29-2026</desc>
-  </programme>
-  <programme start="20261231000000 -0400" stop="20261231010000 -0400" channel="ontvtonight-69047142-espn2">
     <title lang="es">Saban</title>
     <desc lang="es">The Process - Season 1, Episode 1</desc>
   </programme>
-  <programme start="20261231010000 -0400" stop="20261231020000 -0400" channel="ontvtonight-69047142-espn2">
+  <programme start="20261231000000 -0400" stop="20261231010000 -0400" channel="ontvtonight-69047142-espn2">
     <title lang="es">Saban</title>
     <desc lang="es">Death Valley - Season 1, Episode 2</desc>
   </programme>
-  <programme start="20261231020000 -0400" stop="20261231030000 -0400" channel="ontvtonight-69047142-espn2">
+  <programme start="20261231010000 -0400" stop="20261231020000 -0400" channel="ontvtonight-69047142-espn2">
     <title lang="es">Saban</title>
     <desc lang="es">Black Diamonds - Season 1, Episode 3</desc>
+  </programme>
+  <programme start="20261231020000 -0400" stop="20261231030000 -0400" channel="ontvtonight-69047142-espn2">
+    <title lang="es">Saban</title>
+    <desc lang="es">Home - Season 1, Episode 4</desc>
   </programme>
   <programme start="20261231030000 -0400" stop="20261231040000 -0400" channel="ontvtonight-69047142-espn2">
     <title lang="es">SportsCenter</title>
@@ -9211,7 +9220,8 @@
     <desc lang="es">12-31-2026 - Season 2026, Episode 258</desc>
   </programme>
   <programme start="20261231120000 -0400" stop="20261231140000 -0400" channel="ontvtonight-69047142-espn2">
-    <title lang="es">The Pat McAfee Show</title>
+    <title lang="es">First Take</title>
+    <desc lang="es">12-31-2026</desc>
   </programme>
   <programme start="20261231140000 -0400" stop="20261231150000 -0400" channel="ontvtonight-69047142-espn2">
     <title lang="es">The Mina Kimes Show featuring Lenny</title>
@@ -9339,11 +9349,11 @@
   </programme>
   <programme start="20261231020000 -0400" stop="20261231030000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
     <title lang="es">Fútbol Picante</title>
-    <desc lang="es">La Máquina: Huiqui ¿el camino hacia una dinastía?</desc>
+    <desc lang="es">Noche Chivas: De vuelta a la gloria</desc>
   </programme>
   <programme start="20261231020000 -0400" stop="20261231030000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
     <title lang="es">Fútbol Picante</title>
-    <desc lang="es">Noche Chivas: De vuelta a la gloria</desc>
+    <desc lang="es">La Máquina: Huiqui ¿el camino hacia una dinastía?</desc>
   </programme>
   <programme start="20261231030000 -0400" stop="20261231040000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
     <title lang="es">SportsCenter</title>
@@ -9353,66 +9363,66 @@
   </programme>
   <programme start="20261231040000 -0400" stop="20261231050000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
     <title lang="es">Fútbol Picante</title>
-    <desc lang="es">La Máquina: Huiqui ¿el camino hacia una dinastía?</desc>
+    <desc lang="es">Noche Chivas: De vuelta a la gloria</desc>
   </programme>
   <programme start="20261231040000 -0400" stop="20261231050000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
     <title lang="es">Fútbol Picante</title>
+    <desc lang="es">La Máquina: Huiqui ¿el camino hacia una dinastía?</desc>
+  </programme>
+  <programme start="20261231050000 -0400" stop="20261231060000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261231050000 -0400" stop="20261231060000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261231060000 -0400" stop="20261231070000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
+    <title lang="es">Fútbol Picante</title>
     <desc lang="es">Noche Chivas: De vuelta a la gloria</desc>
-  </programme>
-  <programme start="20261231050000 -0400" stop="20261231060000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
-    <title lang="es">SportsCenter</title>
-  </programme>
-  <programme start="20261231050000 -0400" stop="20261231060000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
-    <title lang="es">SportsCenter</title>
   </programme>
   <programme start="20261231060000 -0400" stop="20261231070000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
     <title lang="es">Fútbol Picante</title>
     <desc lang="es">La Máquina: Huiqui ¿el camino hacia una dinastía?</desc>
   </programme>
-  <programme start="20261231060000 -0400" stop="20261231070000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
+  <programme start="20261231070000 -0400" stop="20261231080000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261231070000 -0400" stop="20261231080000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261231080000 -0400" stop="20261231090000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
     <title lang="es">Fútbol Picante</title>
     <desc lang="es">Noche Chivas: De vuelta a la gloria</desc>
-  </programme>
-  <programme start="20261231070000 -0400" stop="20261231080000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
-    <title lang="es">SportsCenter</title>
-  </programme>
-  <programme start="20261231070000 -0400" stop="20261231080000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
-    <title lang="es">SportsCenter</title>
   </programme>
   <programme start="20261231080000 -0400" stop="20261231090000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
     <title lang="es">ESPN Beisbol</title>
   </programme>
-  <programme start="20261231080000 -0400" stop="20261231090000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
+  <programme start="20261231090000 -0400" stop="20261231100000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261231090000 -0400" stop="20261231100000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
+    <title lang="es">SportsCenter</title>
+  </programme>
+  <programme start="20261231100000 -0400" stop="20261231110000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
     <title lang="es">Fútbol Picante</title>
     <desc lang="es">Noche Chivas: De vuelta a la gloria</desc>
-  </programme>
-  <programme start="20261231090000 -0400" stop="20261231100000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
-    <title lang="es">SportsCenter</title>
-  </programme>
-  <programme start="20261231090000 -0400" stop="20261231100000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
-    <title lang="es">SportsCenter</title>
   </programme>
   <programme start="20261231100000 -0400" stop="20261231110000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
     <title lang="es">Fútbol Picante</title>
     <desc lang="es">La Máquina: Huiqui ¿el camino hacia una dinastía?</desc>
   </programme>
-  <programme start="20261231100000 -0400" stop="20261231110000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
-    <title lang="es">Fútbol Picante</title>
-    <desc lang="es">Noche Chivas: De vuelta a la gloria</desc>
-  </programme>
   <programme start="20261231110000 -0400" stop="20261231120000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
     <title lang="es">SportsCenter</title>
   </programme>
   <programme start="20261231110000 -0400" stop="20261231120000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
     <title lang="es">SportsCenter</title>
-  </programme>
-  <programme start="20261231120000 -0400" stop="20261231153000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
-    <title lang="es">Fútbol americano universitario NCAA</title>
-    <desc lang="es">Florida vs. Nebraska</desc>
   </programme>
   <programme start="20261231120000 -0400" stop="20261231130000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
     <title lang="es">Fútbol Picante</title>
     <desc lang="es">Noche Chivas: De vuelta a la gloria</desc>
+  </programme>
+  <programme start="20261231120000 -0400" stop="20261231153000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
+    <title lang="es">Fútbol americano universitario NCAA</title>
+    <desc lang="es">Florida vs. Nebraska</desc>
   </programme>
   <programme start="20261231130000 -0400" stop="20261231140000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
     <title lang="es">SportsCenter</title>
@@ -9440,7 +9450,7 @@
     <title lang="es">SportsCenter</title>
   </programme>
   <programme start="20261231200000 -0400" stop="20261231210000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
-    <title lang="es">Deporte: Será Anunciado</title>
+    <title lang="es">ESPN Beisbol</title>
   </programme>
   <programme start="20261231200000 -0400" stop="20261231210000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
     <title lang="es">Deporte: Será Anunciado</title>
@@ -9463,10 +9473,10 @@
   </programme>
   <programme start="20261231230000 -0400" stop="20270101000000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
     <title lang="es">SportsCenter</title>
-    <desc lang="es">100 mejores jugadas del año</desc>
   </programme>
   <programme start="20261231230000 -0400" stop="20270101000000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
     <title lang="es">SportsCenter</title>
+    <desc lang="es">100 mejores jugadas del año</desc>
   </programme>
   <programme start="20270101000000 -0400" stop="20270101010000 -0400" channel="ontvtonight-4509538055-espn-deportes-puerto-rico-blackout">
     <title lang="es">Fútbol Picante</title>
@@ -10018,11 +10028,11 @@
     <title lang="es">FIBA 3x3 Basketball World Tour</title>
     <desc lang="es">Final Baskets Bonn vs. Amsterdam Rabobank</desc>
   </programme>
-  <programme start="20270101220000 -0400" stop="20270102010000 -0400" channel="ontvtonight-317907389-bein-sports-english">
+  <programme start="20270101220000 -0400" stop="20270101230000 -0400" channel="ontvtonight-317907389-bein-sports-english">
     <title lang="es">Naiza Fighting Championship</title>
     <desc lang="es">Naiza FC 87: Badrudinov vs. Kasymzhanov</desc>
   </programme>
-  <programme start="20270101220000 -0400" stop="20270101230000 -0400" channel="ontvtonight-317907389-bein-sports-english">
+  <programme start="20270101220000 -0400" stop="20270102010000 -0400" channel="ontvtonight-317907389-bein-sports-english">
     <title lang="es">Naiza Fighting Championship</title>
     <desc lang="es">Naiza FC 87: Badrudinov vs. Kasymzhanov</desc>
   </programme>
@@ -10493,10 +10503,10 @@
   <programme start="20270101220000 -0400" stop="20270101230000 -0400" channel="ontvtonight-376668214-wjpx-sonlife">
     <title lang="es">Crossfire Service</title>
   </programme>
-  <programme start="20270101230000 -0400" stop="20270102000000 -0400" channel="ontvtonight-376668214-wjpx-sonlife">
+  <programme start="20270101230000 -0400" stop="20270102010000 -0400" channel="ontvtonight-376668214-wjpx-sonlife">
     <title lang="es">FWC Music</title>
   </programme>
-  <programme start="20270101230000 -0400" stop="20270102010000 -0400" channel="ontvtonight-376668214-wjpx-sonlife">
+  <programme start="20270101230000 -0400" stop="20270102000000 -0400" channel="ontvtonight-376668214-wjpx-sonlife">
     <title lang="es">FWC Music</title>
   </programme>
   <programme start="20270102010000 -0400" stop="20270102030000 -0400" channel="ontvtonight-376668214-wjpx-sonlife">
@@ -10945,8 +10955,21 @@
     <title lang="es">Béisbol puertorriqueño</title>
     <desc lang="es">Criollos de Caguas vs. Leones de Ponce</desc>
   </programme>
+  <programme start="20261231010000 -0400" stop="20261231013000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Memorables</title>
+    <desc lang="es">Johnny Bench</desc>
+  </programme>
+  <programme start="20261231013000 -0400" stop="20261231020000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Balandrismo</title>
+  </programme>
   <programme start="20261231020000 -0400" stop="20261231023000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
     <title lang="es">Programación pagada</title>
+  </programme>
+  <programme start="20261231020000 -0400" stop="20261231023000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Programación pagada</title>
+  </programme>
+  <programme start="20261231023000 -0400" stop="20261231030000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Balandrismo</title>
   </programme>
   <programme start="20261231023000 -0400" stop="20261231030000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
     <title lang="es">Balandrismo</title>
@@ -10954,7 +10977,16 @@
   <programme start="20261231030000 -0400" stop="20261231040000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
     <title lang="es">La linea deportiva</title>
   </programme>
+  <programme start="20261231030000 -0400" stop="20261231040000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">La linea deportiva</title>
+  </programme>
   <programme start="20261231040000 -0400" stop="20261231050000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Super Estrellas: Lucha Libre</title>
+  </programme>
+  <programme start="20261231040000 -0400" stop="20261231050000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Super Estrellas: Lucha Libre</title>
+  </programme>
+  <programme start="20261231050000 -0400" stop="20261231060000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
     <title lang="es">Super Estrellas: Lucha Libre</title>
   </programme>
   <programme start="20261231050000 -0400" stop="20261231060000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
@@ -10963,140 +10995,168 @@
   <programme start="20261231060000 -0400" stop="20261231070000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
     <title lang="es">Programación pagada</title>
   </programme>
-  <programme start="20261231070000 -0400" stop="20261231130000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+  <programme start="20261231060000 -0400" stop="20261231070000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Programación pagada</title>
+  </programme>
+  <programme start="20261231070000 -0400" stop="20261231100000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Programación pagada</title>
+  </programme>
+  <programme start="20261231070000 -0400" stop="20261231100000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Programación pagada</title>
+  </programme>
+  <programme start="20261231100000 -0400" stop="20261231103000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Programación pagada</title>
+  </programme>
+  <programme start="20261231100000 -0400" stop="20261231103000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Programación pagada</title>
+  </programme>
+  <programme start="20261231103000 -0400" stop="20261231110000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Programación pagada</title>
+  </programme>
+  <programme start="20261231103000 -0400" stop="20261231110000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Programación pagada</title>
+  </programme>
+  <programme start="20261231110000 -0400" stop="20261231113000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Programación pagada</title>
+  </programme>
+  <programme start="20261231110000 -0400" stop="20261231113000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Programación pagada</title>
+  </programme>
+  <programme start="20261231113000 -0400" stop="20261231120000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Programación pagada</title>
+  </programme>
+  <programme start="20261231113000 -0400" stop="20261231120000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Programación pagada</title>
+  </programme>
+  <programme start="20261231120000 -0400" stop="20261231123000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Programación pagada</title>
+  </programme>
+  <programme start="20261231120000 -0400" stop="20261231123000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Programación pagada</title>
+  </programme>
+  <programme start="20261231123000 -0400" stop="20261231130000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Programación pagada</title>
+  </programme>
+  <programme start="20261231123000 -0400" stop="20261231130000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
     <title lang="es">Programación pagada</title>
   </programme>
   <programme start="20261231130000 -0400" stop="20261231140000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
     <title lang="es">La linea deportiva</title>
   </programme>
+  <programme start="20261231130000 -0400" stop="20261231140000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">La linea deportiva</title>
+  </programme>
   <programme start="20261231140000 -0400" stop="20261231170000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
-    <title lang="es">Deporte: Será Anunciado</title>
+    <title lang="es">Béisbol puertorriqueño</title>
+    <desc lang="es">Criollos de Caguas vs. Cangrejeros de Santurce</desc>
+  </programme>
+  <programme start="20261231140000 -0400" stop="20261231190000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Justas L.A.I</title>
   </programme>
   <programme start="20261231170000 -0400" stop="20261231173000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
     <title lang="es">Balandrismo</title>
   </programme>
-  <programme start="20261231173000 -0400" stop="20261231190000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
-    <title lang="es">Deporte: Será Anunciado</title>
+  <programme start="20261231173000 -0400" stop="20261231180000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">MLB Epic 2011 World Series</title>
+  </programme>
+  <programme start="20261231180000 -0400" stop="20261231190000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Clásico Mundial de Béisbol 2017</title>
   </programme>
   <programme start="20261231190000 -0400" stop="20261231200000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
     <title lang="es">La linea deportiva</title>
   </programme>
-  <programme start="20261231200000 -0400" stop="20261231210000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
-    <title lang="es">Deporte: Será Anunciado</title>
+  <programme start="20261231190000 -0400" stop="20261231200000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">La linea deportiva</title>
   </programme>
-  <programme start="20261231200000 -0400" stop="20270101020000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
-    <title lang="es">Deporte: Será Anunciado</title>
+  <programme start="20261231200000 -0400" stop="20261231230000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Béisbol puertorriqueño</title>
+    <desc lang="es">Criollos de Caguas vs. Cangrejeros de Santurce</desc>
   </programme>
-  <programme start="20270101010000 -0400" stop="20270101020000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
-    <title lang="es">Deporte: Será Anunciado</title>
+  <programme start="20261231200000 -0400" stop="20261231203000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Wapa Deportes 2</title>
   </programme>
-  <programme start="20270101020000 -0400" stop="20270101023000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+  <programme start="20261231203000 -0400" stop="20261231210000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Wapa Deportes 2</title>
+  </programme>
+  <programme start="20261231210000 -0400" stop="20261231213000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Wapa Deportes 2</title>
+  </programme>
+  <programme start="20261231213000 -0400" stop="20261231220000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Wapa Deportes 2</title>
+  </programme>
+  <programme start="20261231220000 -0400" stop="20261231223000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Wapa Deportes 2</title>
+  </programme>
+  <programme start="20261231223000 -0400" stop="20261231230000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">MLB Epic 2011 World Series</title>
+  </programme>
+  <programme start="20261231230000 -0400" stop="20270101000000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">FIBA World Cup Qualifiers</title>
+    <desc lang="es">Puerto Rico vs. Panamá</desc>
+  </programme>
+  <programme start="20261231230000 -0400" stop="20270101000000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Bienvenida 2027</title>
+  </programme>
+  <programme start="20270101230000 -0400" stop="20270102030000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Bienvenida 2027</title>
+  </programme>
+  <programme start="20270102030000 -0400" stop="20270102033000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
     <title lang="es">Programación pagada</title>
   </programme>
-  <programme start="20270101020000 -0400" stop="20270101023000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
-    <title lang="es">Programación pagada</title>
-  </programme>
-  <programme start="20270101023000 -0400" stop="20270101030000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+  <programme start="20270102033000 -0400" stop="20270102040000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
     <title lang="es">Balandrismo</title>
   </programme>
-  <programme start="20270101023000 -0400" stop="20270101030000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
-    <title lang="es">Deporte: Será Anunciado</title>
-  </programme>
-  <programme start="20270101030000 -0400" stop="20270101040000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
-    <title lang="es">La linea deportiva</title>
-  </programme>
-  <programme start="20270101030000 -0400" stop="20270101040000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
-    <title lang="es">La linea deportiva</title>
-  </programme>
-  <programme start="20270101040000 -0400" stop="20270101050000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+  <programme start="20270102040000 -0400" stop="20270102050000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
     <title lang="es">Super Estrellas: Lucha Libre</title>
   </programme>
-  <programme start="20270101040000 -0400" stop="20270101050000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+  <programme start="20270102050000 -0400" stop="20270102060000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
     <title lang="es">Super Estrellas: Lucha Libre</title>
   </programme>
-  <programme start="20270101050000 -0400" stop="20270101060000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
-    <title lang="es">Super Estrellas: Lucha Libre</title>
-  </programme>
-  <programme start="20270101050000 -0400" stop="20270101060000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
-    <title lang="es">Super Estrellas: Lucha Libre</title>
-  </programme>
-  <programme start="20270101060000 -0400" stop="20270101070000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+  <programme start="20270102060000 -0400" stop="20270102070000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
     <title lang="es">Programación pagada</title>
   </programme>
-  <programme start="20270101060000 -0400" stop="20270101070000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+  <programme start="20270102070000 -0400" stop="20270102100000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
     <title lang="es">Programación pagada</title>
   </programme>
-  <programme start="20270101070000 -0400" stop="20270101100000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+  <programme start="20270102100000 -0400" stop="20270102103000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
     <title lang="es">Programación pagada</title>
   </programme>
-  <programme start="20270101070000 -0400" stop="20270101100000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+  <programme start="20270102103000 -0400" stop="20270102110000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
     <title lang="es">Programación pagada</title>
   </programme>
-  <programme start="20270101100000 -0400" stop="20270101103000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+  <programme start="20270102110000 -0400" stop="20270102113000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
     <title lang="es">Programación pagada</title>
   </programme>
-  <programme start="20270101100000 -0400" stop="20270101103000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+  <programme start="20270102113000 -0400" stop="20270102120000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
     <title lang="es">Programación pagada</title>
   </programme>
-  <programme start="20270101103000 -0400" stop="20270101110000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+  <programme start="20270102120000 -0400" stop="20270102123000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
     <title lang="es">Programación pagada</title>
   </programme>
-  <programme start="20270101103000 -0400" stop="20270101110000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+  <programme start="20270102123000 -0400" stop="20270102130000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
     <title lang="es">Programación pagada</title>
   </programme>
-  <programme start="20270101110000 -0400" stop="20270101113000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
-    <title lang="es">Programación pagada</title>
+  <programme start="20270102130000 -0400" stop="20270102160000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Clásicos de Beltran</title>
+    <desc lang="es">Saint Louis Cardinals vs. Houston Astros 2004</desc>
   </programme>
-  <programme start="20270101110000 -0400" stop="20270101113000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
-    <title lang="es">Programación pagada</title>
+  <programme start="20270102160000 -0400" stop="20270102190000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Clásicos de Beltran</title>
+    <desc lang="es">Pittsburgh Pirates vs. Saint Louis Cardinals, 2012</desc>
   </programme>
-  <programme start="20270101113000 -0400" stop="20270101120000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
-    <title lang="es">Programación pagada</title>
-  </programme>
-  <programme start="20270101113000 -0400" stop="20270101120000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
-    <title lang="es">Programación pagada</title>
-  </programme>
-  <programme start="20270101120000 -0400" stop="20270101123000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
-    <title lang="es">Programación pagada</title>
-  </programme>
-  <programme start="20270101120000 -0400" stop="20270101123000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
-    <title lang="es">Programación pagada</title>
-  </programme>
-  <programme start="20270101123000 -0400" stop="20270101130000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
-    <title lang="es">Programación pagada</title>
-  </programme>
-  <programme start="20270101123000 -0400" stop="20270101130000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
-    <title lang="es">Programación pagada</title>
-  </programme>
-  <programme start="20270101130000 -0400" stop="20270101140000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+  <programme start="20270102190000 -0400" stop="20270102200000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
     <title lang="es">La linea deportiva</title>
   </programme>
-  <programme start="20270101130000 -0400" stop="20270101140000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
-    <title lang="es">La linea deportiva</title>
+  <programme start="20270102200000 -0400" stop="20270102233000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Clásico Mundial de Béisbol 2026</title>
+    <desc lang="es">Semifinales: Venezuela vs. Italia</desc>
   </programme>
-  <programme start="20270101140000 -0400" stop="20270101170000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
-    <title lang="es">Deporte: Será Anunciado</title>
+  <programme start="20270102233000 -0400" stop="20270103000000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Memorables</title>
+    <desc lang="es">Johnny Bench</desc>
   </programme>
-  <programme start="20270101140000 -0400" stop="20270101190000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
-    <title lang="es">Deporte: Será Anunciado</title>
-  </programme>
-  <programme start="20270101170000 -0400" stop="20270101173000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
-    <title lang="es">Balandrismo</title>
-  </programme>
-  <programme start="20270101173000 -0400" stop="20270101190000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
-    <title lang="es">Deporte: Será Anunciado</title>
-  </programme>
-  <programme start="20270101190000 -0400" stop="20270101200000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
-    <title lang="es">La linea deportiva</title>
-  </programme>
-  <programme start="20270101190000 -0400" stop="20270101200000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
-    <title lang="es">La linea deportiva</title>
-  </programme>
-  <programme start="20270101200000 -0400" stop="20270101210000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
-    <title lang="es">Deporte: Será Anunciado</title>
-  </programme>
-  <programme start="20270101200000 -0400" stop="20270101210000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
-    <title lang="es">Deporte: Será Anunciado</title>
+  <programme start="20270103000000 -0400" stop="20270103010000 -0400" channel="ontvtonight-3266577716-wapa-2-deportes-sdtv">
+    <title lang="es">Clásico Mundial de Béisbol 2026</title>
   </programme>
   <programme start="20261230180000 -0400" stop="20261231050000 -0400" channel="ontvtonight-69034742-wmei-puerto-rico">
     <title lang="es">Off-Air</title>
@@ -11166,10 +11226,10 @@
     <title lang="es">The Saint</title>
     <desc lang="es">Locate and Destroy - Season 5, Episode 12</desc>
   </programme>
-  <programme start="20261231180000 -0400" stop="20261231190000 -0400" channel="ontvtonight-69034742-wmei-puerto-rico">
+  <programme start="20261231180000 -0400" stop="20270101050000 -0400" channel="ontvtonight-69034742-wmei-puerto-rico">
     <title lang="es">Off-Air</title>
   </programme>
-  <programme start="20261231180000 -0400" stop="20270101050000 -0400" channel="ontvtonight-69034742-wmei-puerto-rico">
+  <programme start="20261231180000 -0400" stop="20261231190000 -0400" channel="ontvtonight-69034742-wmei-puerto-rico">
     <title lang="es">Off-Air</title>
   </programme>
   <programme start="20270101050000 -0400" stop="20270101060000 -0400" channel="ontvtonight-69034742-wmei-puerto-rico">
@@ -12109,82 +12169,82 @@
   </programme>
   <programme start="20261231040000 -0400" stop="20261231050000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">Below Deck</title>
-    <desc lang="es">Deadliest Snatch - Season 10, Episode 2</desc>
+    <desc lang="es">The Thunder From Down Under - Season 10, Episode 4</desc>
   </programme>
   <programme start="20261231040000 -0400" stop="20261231050000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">Below Deck</title>
-    <desc lang="es">The Thunder From Down Under - Season 10, Episode 4</desc>
-  </programme>
-  <programme start="20261231050000 -0400" stop="20261231060000 -0400" channel="ontvtonight-69046977-bravo-east">
-    <title lang="es">Below Deck</title>
-    <desc lang="es">The Muff-Truff Experience - Season 10, Episode 3</desc>
+    <desc lang="es">Deadliest Snatch - Season 10, Episode 2</desc>
   </programme>
   <programme start="20261231050000 -0400" stop="20261231060000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">Below Deck</title>
     <desc lang="es">His Watch Has Ended - Season 10, Episode 5</desc>
   </programme>
-  <programme start="20261231060000 -0400" stop="20261231070000 -0400" channel="ontvtonight-69046977-bravo-east">
-    <title lang="es">Wife Swap: The Real Housewives Edition</title>
-    <desc lang="es">Overdressed And Underprepared - Season 1, Episode 2</desc>
+  <programme start="20261231050000 -0400" stop="20261231060000 -0400" channel="ontvtonight-69046977-bravo-east">
+    <title lang="es">Below Deck</title>
+    <desc lang="es">The Muff-Truff Experience - Season 10, Episode 3</desc>
   </programme>
   <programme start="20261231060000 -0400" stop="20261231070000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">Winter House</title>
     <desc lang="es">Saints &amp;amp; Sinners - Season 2, Episode 3</desc>
   </programme>
-  <programme start="20261231070000 -0400" stop="20261231080000 -0400" channel="ontvtonight-69046977-bravo-east">
+  <programme start="20261231060000 -0400" stop="20261231070000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">Wife Swap: The Real Housewives Edition</title>
-    <desc lang="es">Too Cool For Gabagool - Season 1, Episode 3</desc>
+    <desc lang="es">Overdressed And Underprepared - Season 1, Episode 2</desc>
   </programme>
   <programme start="20261231070000 -0400" stop="20261231080000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">Winter House</title>
     <desc lang="es">Highs and Froze - Season 2, Episode 4</desc>
   </programme>
-  <programme start="20261231080000 -0400" stop="20261231090000 -0400" channel="ontvtonight-69046977-bravo-east">
+  <programme start="20261231070000 -0400" stop="20261231080000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">Wife Swap: The Real Housewives Edition</title>
-    <desc lang="es">Daddy Duties Vs. Daddy Dont&amp;#039;s - Season 1, Episode 4</desc>
+    <desc lang="es">Too Cool For Gabagool - Season 1, Episode 3</desc>
   </programme>
   <programme start="20261231080000 -0400" stop="20261231090000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">Winter House</title>
     <desc lang="es">Cold Shoulder - Season 2, Episode 5</desc>
   </programme>
-  <programme start="20261231090000 -0400" stop="20261231100000 -0400" channel="ontvtonight-69046977-bravo-east">
+  <programme start="20261231080000 -0400" stop="20261231090000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">Wife Swap: The Real Housewives Edition</title>
-    <desc lang="es">All Is Ferret In Love And War - Season 1, Episode 1</desc>
+    <desc lang="es">Daddy Duties Vs. Daddy Dont&amp;#039;s - Season 1, Episode 4</desc>
   </programme>
   <programme start="20261231090000 -0400" stop="20261231100000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">Winter House</title>
     <desc lang="es">Friendships on Ice - Season 2, Episode 6</desc>
   </programme>
-  <programme start="20261231100000 -0400" stop="20261231110000 -0400" channel="ontvtonight-69046977-bravo-east">
-    <title lang="es">The Real Housewives Of Salt Lake City</title>
-    <desc lang="es">Boss Up Or Shut Up - Season 7, Episode 6</desc>
+  <programme start="20261231090000 -0400" stop="20261231100000 -0400" channel="ontvtonight-69046977-bravo-east">
+    <title lang="es">Wife Swap: The Real Housewives Edition</title>
+    <desc lang="es">All Is Ferret In Love And War - Season 1, Episode 1</desc>
   </programme>
   <programme start="20261231100000 -0400" stop="20261231110000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">Winter House</title>
     <desc lang="es">If Looks Could Chill - Season 2, Episode 7</desc>
   </programme>
-  <programme start="20261231110000 -0400" stop="20261231120000 -0400" channel="ontvtonight-69046977-bravo-east">
+  <programme start="20261231100000 -0400" stop="20261231110000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives Of Salt Lake City</title>
-    <desc lang="es">Star Signs And Struggles - Season 7, Episode 7</desc>
+    <desc lang="es">Boss Up Or Shut Up - Season 7, Episode 6</desc>
   </programme>
   <programme start="20261231110000 -0400" stop="20261231120000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">Winter House</title>
     <desc lang="es">Stowe Messy - Season 2, Episode 8</desc>
   </programme>
-  <programme start="20261231120000 -0400" stop="20261231130000 -0400" channel="ontvtonight-69046977-bravo-east">
+  <programme start="20261231110000 -0400" stop="20261231120000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives Of Salt Lake City</title>
-    <desc lang="es">Reiki&amp;#039;d Over the Coals - Season 8, Episode 2</desc>
+    <desc lang="es">Star Signs And Struggles - Season 7, Episode 7</desc>
   </programme>
   <programme start="20261231120000 -0400" stop="20261231130000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">Winter House</title>
     <desc lang="es">Until We Gnar Again - Season 2, Episode 9</desc>
   </programme>
-  <programme start="20261231130000 -0400" stop="20261231140000 -0400" channel="ontvtonight-69046977-bravo-east">
+  <programme start="20261231120000 -0400" stop="20261231130000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives Of Salt Lake City</title>
-    <desc lang="es">Feed Her to the Sharks - Season 8, Episode 3</desc>
+    <desc lang="es">Reiki&amp;#039;d Over the Coals - Season 8, Episode 2</desc>
   </programme>
   <programme start="20261231130000 -0400" stop="20261231160000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">F9 (2021)</title>
+  </programme>
+  <programme start="20261231130000 -0400" stop="20261231140000 -0400" channel="ontvtonight-69046977-bravo-east">
+    <title lang="es">The Real Housewives Of Salt Lake City</title>
+    <desc lang="es">Feed Her to the Sharks - Season 8, Episode 3</desc>
   </programme>
   <programme start="20261231140000 -0400" stop="20261231150000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives Of Salt Lake City</title>
@@ -12194,12 +12254,12 @@
     <title lang="es">The Real Housewives Of Salt Lake City</title>
     <desc lang="es">Maui Mystery, Solved - Season 8, Episode 5</desc>
   </programme>
+  <programme start="20261231160000 -0400" stop="20261231190000 -0400" channel="ontvtonight-69046977-bravo-east">
+    <title lang="es">Fast X (2023)</title>
+  </programme>
   <programme start="20261231160000 -0400" stop="20261231170000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives Of Salt Lake City</title>
     <desc lang="es">Lei Down the Law - Season 8, Episode 6</desc>
-  </programme>
-  <programme start="20261231160000 -0400" stop="20261231190000 -0400" channel="ontvtonight-69046977-bravo-east">
-    <title lang="es">Fast X (2023)</title>
   </programme>
   <programme start="20261231170000 -0400" stop="20261231180000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives Of Salt Lake City</title>
@@ -12209,12 +12269,12 @@
     <title lang="es">The Real Housewives Of Salt Lake City</title>
     <desc lang="es">Roast Redux - Season 8, Episode 8</desc>
   </programme>
+  <programme start="20261231190000 -0400" stop="20261231220000 -0400" channel="ontvtonight-69046977-bravo-east">
+    <title lang="es">F9 (2021)</title>
+  </programme>
   <programme start="20261231190000 -0400" stop="20261231200000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives Of Salt Lake City</title>
     <desc lang="es">Your Energy Is Tragic, Tragic - Season 8, Episode 9</desc>
-  </programme>
-  <programme start="20261231190000 -0400" stop="20261231220000 -0400" channel="ontvtonight-69046977-bravo-east">
-    <title lang="es">F9 (2021)</title>
   </programme>
   <programme start="20261231200000 -0400" stop="20261231210000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">The Real Housewives Of Salt Lake City</title>
@@ -12225,11 +12285,11 @@
     <desc lang="es">Mommy Cheerest</desc>
   </programme>
   <programme start="20261231220000 -0400" stop="20261231230000 -0400" channel="ontvtonight-69046977-bravo-east">
-    <title lang="es">Wife Swap: The Real Housewives Edition</title>
-    <desc lang="es">Nine Kids And A Baby Gorgeous</desc>
+    <title lang="es">Fast X (2023)</title>
   </programme>
   <programme start="20261231220000 -0400" stop="20261231230000 -0400" channel="ontvtonight-69046977-bravo-east">
-    <title lang="es">Fast X (2023)</title>
+    <title lang="es">Wife Swap: The Real Housewives Edition</title>
+    <desc lang="es">Nine Kids And A Baby Gorgeous</desc>
   </programme>
   <programme start="20261231230000 -0400" stop="20270101000000 -0400" channel="ontvtonight-69046977-bravo-east">
     <title lang="es">Wife Swap: The Real Housewives Edition</title>
@@ -12342,19 +12402,19 @@
     <desc lang="es">#111 - Season 1, Episode 11</desc>
   </programme>
   <programme start="20261231040200 -0400" stop="20261231043200 -0400" channel="ontvtonight-69047068-ae-network-east">
-    <title lang="es">Informational Programming</title>
+    <title lang="es">Paid Programming</title>
   </programme>
   <programme start="20261231043200 -0400" stop="20261231050200 -0400" channel="ontvtonight-69047068-ae-network-east">
-    <title lang="es">Informational Programming</title>
+    <title lang="es">Overwhelmed with IRS Debt?</title>
   </programme>
   <programme start="20261231050200 -0400" stop="20261231053100 -0400" channel="ontvtonight-69047068-ae-network-east">
-    <title lang="es">Informational Programming</title>
+    <title lang="es">Paid Programming</title>
   </programme>
   <programme start="20261231053100 -0400" stop="20261231060000 -0400" channel="ontvtonight-69047068-ae-network-east">
-    <title lang="es">Informational Programming</title>
+    <title lang="es">Jacuzzi Bath Remodel</title>
   </programme>
   <programme start="20261231060000 -0400" stop="20261231063000 -0400" channel="ontvtonight-69047068-ae-network-east">
-    <title lang="es">Informational Programming</title>
+    <title lang="es">Overwhelmed with IRS Debt?</title>
   </programme>
   <programme start="20261231063000 -0400" stop="20261231070000 -0400" channel="ontvtonight-69047068-ae-network-east">
     <title lang="es">Joni Table Talk</title>
@@ -12439,11 +12499,11 @@
     <title lang="es">Ozark Law</title>
     <desc lang="es">Over the Limit - Season 3, Episode 4</desc>
   </programme>
-  <programme start="20261231230400 -0400" stop="20270101000400 -0400" channel="ontvtonight-69047068-ae-network-east">
+  <programme start="20261231230400 -0400" stop="20270101000300 -0400" channel="ontvtonight-69047068-ae-network-east">
     <title lang="es">Ozark Law</title>
     <desc lang="es">Summer is Back! - Season 3, Episode 1</desc>
   </programme>
-  <programme start="20261231230400 -0400" stop="20270101000300 -0400" channel="ontvtonight-69047068-ae-network-east">
+  <programme start="20261231230400 -0400" stop="20270101000400 -0400" channel="ontvtonight-69047068-ae-network-east">
     <title lang="es">Ozark Law</title>
     <desc lang="es">Summer is Back! - Season 3, Episode 1</desc>
   </programme>
@@ -12464,19 +12524,19 @@
     <desc lang="es">Summer is Back! - Season 3, Episode 1</desc>
   </programme>
   <programme start="20270101040200 -0400" stop="20270101043200 -0400" channel="ontvtonight-69047068-ae-network-east">
-    <title lang="es">Informational Programming</title>
+    <title lang="es">Paid Programming</title>
   </programme>
   <programme start="20270101043200 -0400" stop="20270101050200 -0400" channel="ontvtonight-69047068-ae-network-east">
-    <title lang="es">Informational Programming</title>
+    <title lang="es">Paid Programming</title>
   </programme>
   <programme start="20270101050200 -0400" stop="20270101053100 -0400" channel="ontvtonight-69047068-ae-network-east">
-    <title lang="es">Informational Programming</title>
+    <title lang="es">Paid Programming</title>
   </programme>
   <programme start="20270101053100 -0400" stop="20270101060000 -0400" channel="ontvtonight-69047068-ae-network-east">
-    <title lang="es">Informational Programming</title>
+    <title lang="es">Paid Programming</title>
   </programme>
   <programme start="20270101060000 -0400" stop="20270101063000 -0400" channel="ontvtonight-69047068-ae-network-east">
-    <title lang="es">Informational Programming</title>
+    <title lang="es">Paid Programming</title>
   </programme>
   <programme start="20270101063000 -0400" stop="20270101070000 -0400" channel="ontvtonight-69047068-ae-network-east">
     <title lang="es">Joni Table Talk</title>
@@ -12598,19 +12658,19 @@
     <desc lang="es">House of Secrets - Season 1, Episode 5</desc>
   </programme>
   <programme start="20270102040200 -0400" stop="20270102043200 -0400" channel="ontvtonight-69047068-ae-network-east">
-    <title lang="es">Informational Programming</title>
+    <title lang="es">Paid Programming</title>
   </programme>
   <programme start="20270102043200 -0400" stop="20270102050200 -0400" channel="ontvtonight-69047068-ae-network-east">
-    <title lang="es">Informational Programming</title>
+    <title lang="es">Paid Programming</title>
   </programme>
   <programme start="20270102050200 -0400" stop="20270102053100 -0400" channel="ontvtonight-69047068-ae-network-east">
-    <title lang="es">Informational Programming</title>
+    <title lang="es">Paid Programming</title>
   </programme>
   <programme start="20270102053100 -0400" stop="20270102060000 -0400" channel="ontvtonight-69047068-ae-network-east">
-    <title lang="es">Informational Programming</title>
+    <title lang="es">Paid Programming</title>
   </programme>
   <programme start="20270102060000 -0400" stop="20270102063000 -0400" channel="ontvtonight-69047068-ae-network-east">
-    <title lang="es">Informational Programming</title>
+    <title lang="es">Paid Programming</title>
   </programme>
   <programme start="20270102063000 -0400" stop="20270102070000 -0400" channel="ontvtonight-69047068-ae-network-east">
     <title lang="es">Joni Table Talk</title>
@@ -14077,10 +14137,10 @@
   <programme start="20261231200000 -0400" stop="20261231230000 -0400" channel="ontvtonight-69023635-turner-classic-movies">
     <title lang="es">The Towering Inferno (1974)</title>
   </programme>
-  <programme start="20261231230000 -0400" stop="20270101000000 -0400" channel="ontvtonight-69023635-turner-classic-movies">
+  <programme start="20261231230000 -0400" stop="20270101013000 -0400" channel="ontvtonight-69023635-turner-classic-movies">
     <title lang="es">On the Beach (1959)</title>
   </programme>
-  <programme start="20261231230000 -0400" stop="20270101013000 -0400" channel="ontvtonight-69023635-turner-classic-movies">
+  <programme start="20261231230000 -0400" stop="20270101000000 -0400" channel="ontvtonight-69023635-turner-classic-movies">
     <title lang="es">On the Beach (1959)</title>
   </programme>
   <programme start="20270101000000 -0400" stop="20270101020000 -0400" channel="ontvtonight-69023635-turner-classic-movies">
@@ -15586,10 +15646,10 @@
   <programme start="20261231000000 -0400" stop="20261231003000 -0400" channel="ontvtonight-69042751-wuja-pura-palabra-tv">
     <title lang="es">WUJA Pura Palabra TV</title>
   </programme>
-  <programme start="20261231003000 -0400" stop="20270101000000 -0400" channel="ontvtonight-69042751-wuja-pura-palabra-tv">
+  <programme start="20261231003000 -0400" stop="20261231013000 -0400" channel="ontvtonight-69042751-wuja-pura-palabra-tv">
     <title lang="es">WUJA Pura Palabra TV</title>
   </programme>
-  <programme start="20261231003000 -0400" stop="20261231013000 -0400" channel="ontvtonight-69042751-wuja-pura-palabra-tv">
+  <programme start="20261231003000 -0400" stop="20270101000000 -0400" channel="ontvtonight-69042751-wuja-pura-palabra-tv">
     <title lang="es">WUJA Pura Palabra TV</title>
   </programme>
   <programme start="20270101000000 -0400" stop="20270101003000 -0400" channel="ontvtonight-69042751-wuja-pura-palabra-tv">
@@ -16735,11 +16795,11 @@
     <title lang="es">Mysteries Unearthed with Danny Trejo</title>
     <desc lang="es">Heavy Metals - Season 2, Episode 13</desc>
   </programme>
-  <programme start="20270101230500 -0400" stop="20270102000300 -0400" channel="ontvtonight-69023552-history-east">
+  <programme start="20270101230500 -0400" stop="20270102000500 -0400" channel="ontvtonight-69023552-history-east">
     <title lang="es">Mysteries Unearthed with Danny Trejo</title>
     <desc lang="es">Found Fortunes - Season 2, Episode 9</desc>
   </programme>
-  <programme start="20270101230500 -0400" stop="20270102000500 -0400" channel="ontvtonight-69023552-history-east">
+  <programme start="20270101230500 -0400" stop="20270102000300 -0400" channel="ontvtonight-69023552-history-east">
     <title lang="es">Mysteries Unearthed with Danny Trejo</title>
     <desc lang="es">Found Fortunes - Season 2, Episode 9</desc>
   </programme>
@@ -20221,479 +20281,479 @@
     <title lang="es">Rick and Morty</title>
     <desc lang="es">Field of Dreams - Season 9, Episode 10</desc>
   </programme>
-  <programme start="20261230235900 -0400" stop="20261231000400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
-    <title lang="es">Mini Beat Power Rockers</title>
-    <desc lang="es">Los instrumentos sorpresa - Season 4, Episode 6</desc>
-  </programme>
-  <programme start="20261231000400 -0400" stop="20261231001500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230000000 -0400" stop="20261230001100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Hello Kitty: Super Style!</title>
     <desc lang="es">El brazalete hechizado - Season 1, Episode 19</desc>
   </programme>
-  <programme start="20261231001500 -0400" stop="20261231002700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230001100 -0400" stop="20261230002300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Hello Kitty: Super Style!</title>
     <desc lang="es">Demasiadas fridos - Season 1, Episode 20</desc>
   </programme>
-  <programme start="20261231002700 -0400" stop="20261231005300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230002300 -0400" stop="20261230004800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">Hide and Seek / Musical Instruments / Windy Castle / Fancy Dress Party / Shopping</desc>
   </programme>
-  <programme start="20261231005300 -0400" stop="20261231011700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230004800 -0400" stop="20261230011100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa</title>
     <desc lang="es">La guardería - Season 1, Episode 6</desc>
   </programme>
-  <programme start="20261231011700 -0400" stop="20261231012200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230011100 -0400" stop="20261230011600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">Un auto más grande</desc>
   </programme>
-  <programme start="20261231012200 -0400" stop="20261231013400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230011600 -0400" stop="20261230012900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Héroes y hermanos</title>
     <desc lang="es">Samomorfosis - Season 1, Episode 21</desc>
   </programme>
-  <programme start="20261231013400 -0400" stop="20261231014700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230012900 -0400" stop="20261230014100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Héroes y hermanos</title>
     <desc lang="es">Un filtro hermoso - Season 1, Episode 22</desc>
   </programme>
-  <programme start="20261231014700 -0400" stop="20261231015800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230014100 -0400" stop="20261230015200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Héroes y hermanos</title>
     <desc lang="es">Sam entra a la web - Season 1, Episode 23</desc>
   </programme>
-  <programme start="20261231015800 -0400" stop="20261231020900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230015200 -0400" stop="20261230020300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Ba da Bean</title>
     <desc lang="es">Postergación - Season 1, Episode 47</desc>
   </programme>
-  <programme start="20261231020900 -0400" stop="20261231022000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230020300 -0400" stop="20261230021400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Ba da Bean</title>
     <desc lang="es">El libro: la película - Season 1, Episode 48</desc>
   </programme>
-  <programme start="20261231022000 -0400" stop="20261231023200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230021400 -0400" stop="20261230022700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Ba da Bean</title>
     <desc lang="es">Mar adentro - Season 1, Episode 49</desc>
   </programme>
-  <programme start="20261231023200 -0400" stop="20261231024600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230022700 -0400" stop="20261230024000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Underdogs United</title>
     <desc lang="es">El vecino antipático - Season 1, Episode 1</desc>
   </programme>
-  <programme start="20261231024600 -0400" stop="20261231025800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230024000 -0400" stop="20261230025300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Metegol Underdogs United</title>
     <desc lang="es">El discurso motivacional</desc>
   </programme>
-  <programme start="20261231025800 -0400" stop="20261231030900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230025300 -0400" stop="20261230030400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Underdogs United</title>
     <desc lang="es">La jugada imposible - Season 1, Episode 3</desc>
   </programme>
-  <programme start="20261231030900 -0400" stop="20261231033400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230030400 -0400" stop="20261230033000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini Beat Power Rockers</title>
     <desc lang="es">A dormir rockerito / El enigma de la pirámide / ¡He vuelto! / Siente la música / Salvemos a</desc>
   </programme>
-  <programme start="20261231033400 -0400" stop="20261231040000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230033000 -0400" stop="20261230035600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini beat power rockers</title>
     <desc lang="es">¡A rockear! - Season 1, Episode 1</desc>
   </programme>
-  <programme start="20261231040000 -0400" stop="20261231042200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230035600 -0400" stop="20261230041800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">¡Agente binky al rescate!</title>
     <desc lang="es">¡Supercuidador! - Season 3, Episode 13</desc>
   </programme>
-  <programme start="20261231042200 -0400" stop="20261231044500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230041800 -0400" stop="20261230044200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">¡Agente binky al rescate!</title>
     <desc lang="es">Escape del laboratorio - Season 3, Episode 14</desc>
   </programme>
-  <programme start="20261231044500 -0400" stop="20261231051100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230044200 -0400" stop="20261230050800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini Beat Power Rockers</title>
     <desc lang="es">A dormir rockerito / El enigma de la pirámide / ¡He vuelto! / Siente la música / Salvemos a</desc>
   </programme>
-  <programme start="20261231051100 -0400" stop="20261231053500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230050800 -0400" stop="20261230053400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini beat power rockers</title>
     <desc lang="es">¡A rockear! - Season 1, Episode 1</desc>
   </programme>
-  <programme start="20261231053500 -0400" stop="20261231060000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230053400 -0400" stop="20261230060000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini beat power rockers</title>
     <desc lang="es">¡A rockear! - Season 1, Episode 1</desc>
   </programme>
-  <programme start="20261231060000 -0400" stop="20261231062500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230060000 -0400" stop="20261230062600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini beat power rockers</title>
     <desc lang="es">¡A rockear! - Season 1, Episode 1</desc>
   </programme>
-  <programme start="20261231062500 -0400" stop="20261231063800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230062600 -0400" stop="20261230063900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">El mundo de Luna</title>
     <desc lang="es">Baile de robots - Season 7, Episode 9</desc>
   </programme>
-  <programme start="20261231063800 -0400" stop="20261231070000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230063900 -0400" stop="20261230070100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Jorge, el curioso</title>
     <desc lang="es">Mono en la nieve / ¡En sus marcas, listos, flamencos!</desc>
   </programme>
-  <programme start="20261231070000 -0400" stop="20261231071300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230070100 -0400" stop="20261230071400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Bubble&amp;#039;s Hotel</title>
     <desc lang="es">Pez fuera del agua</desc>
   </programme>
-  <programme start="20261231071300 -0400" stop="20261231072700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230071400 -0400" stop="20261230072800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Super Wish</title>
     <desc lang="es">Saltar para ganar - Season 1, Episode 24</desc>
   </programme>
-  <programme start="20261231072700 -0400" stop="20261231073900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230072800 -0400" stop="20261230073900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Super Wish</title>
     <desc lang="es">Bajo el arco iris / No te rindas - Season 1, Episode 20</desc>
   </programme>
-  <programme start="20261231073900 -0400" stop="20261231075000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230073900 -0400" stop="20261230075000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Polly Pocket</title>
     <desc lang="es">El Lulufoofoo Switcherooroo flota - Season 5, Episode 8</desc>
   </programme>
-  <programme start="20261231075000 -0400" stop="20261231080100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230075000 -0400" stop="20261230080200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Topo Gigio</title>
     <desc lang="es">Tan grande como un ratón - Season 2, Episode 5</desc>
   </programme>
-  <programme start="20261231080100 -0400" stop="20261231082500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230080200 -0400" stop="20261230082600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Academia Unicornio</title>
     <desc lang="es">La multitud equivocada - Season 2, Episode 7</desc>
   </programme>
-  <programme start="20261231082500 -0400" stop="20261231084800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230082600 -0400" stop="20261230085100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa</title>
     <desc lang="es">La bota de oro - Season 6, Episode 27</desc>
   </programme>
-  <programme start="20261231084800 -0400" stop="20261231091400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230085100 -0400" stop="20261230091600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa</title>
     <desc lang="es">Vacaciones en el sol - Season 6, Episode 12</desc>
   </programme>
-  <programme start="20261231091400 -0400" stop="20261231091900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230091600 -0400" stop="20261230092100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">Festival de rompecabezas</desc>
   </programme>
-  <programme start="20261231091900 -0400" stop="20261231093100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230092100 -0400" stop="20261230093400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Talking Tom Heroes: Los Superpoderosos</title>
     <desc lang="es">Suddenly Switched - Season 1, Episode 15</desc>
   </programme>
-  <programme start="20261231093100 -0400" stop="20261231094400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230093400 -0400" stop="20261230094500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Talking Tom Heroes: Los Superpoderosos</title>
     <desc lang="es">Hank&amp;#039;s Big Ideas - Season 1, Episode 16</desc>
   </programme>
-  <programme start="20261231094400 -0400" stop="20261231095500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230094500 -0400" stop="20261230095600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Zuk la brujita</title>
     <desc lang="es">Mi papá es un héroe - Season 1, Episode 11</desc>
   </programme>
-  <programme start="20261231095500 -0400" stop="20261231101700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230095600 -0400" stop="20261230101800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mermicorno: Lluvia de Estrellas</title>
     <desc lang="es">Réplicas - Season 2, Episode 1</desc>
   </programme>
-  <programme start="20261231101700 -0400" stop="20261231103000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230101800 -0400" stop="20261230103000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Hello Kitty: Super Style!</title>
     <desc lang="es">En racha - Season 1, Episode 1</desc>
   </programme>
-  <programme start="20261231103000 -0400" stop="20261231104400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230103000 -0400" stop="20261230104300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Hello Kitty: Super Style!</title>
     <desc lang="es">Cazadores de tesoros - Season 1, Episode 4</desc>
   </programme>
-  <programme start="20261231104400 -0400" stop="20261231105600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230104300 -0400" stop="20261230105400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mojo Swoptops</title>
     <desc lang="es">Correo de Mojo</desc>
   </programme>
-  <programme start="20261231105600 -0400" stop="20261231110800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230105400 -0400" stop="20261230110500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mojo Swoptops</title>
     <desc lang="es">Mojo rockea</desc>
   </programme>
-  <programme start="20261231110800 -0400" stop="20261231112100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230110500 -0400" stop="20261230111800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mojo Swoptops</title>
     <desc lang="es">Te agarré la cabra - Season 1, Episode 3</desc>
   </programme>
-  <programme start="20261231112100 -0400" stop="20261231113500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230111800 -0400" stop="20261230113100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mojo Swoptops</title>
     <desc lang="es">Queso a todo dar</desc>
   </programme>
-  <programme start="20261231113500 -0400" stop="20261231114000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230113100 -0400" stop="20261230113600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">Muddy Bob - Season 11, Episode 31</desc>
   </programme>
-  <programme start="20261231114000 -0400" stop="20261231120300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230113600 -0400" stop="20261230115900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">Viaje a la Luna / Juguemos con el abuelo / Mi pez dorado / Parque de diversiones / Números</desc>
   </programme>
-  <programme start="20261231120300 -0400" stop="20261231122700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230115900 -0400" stop="20261230122400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">Funfair - Season 3, Episode 13</desc>
   </programme>
-  <programme start="20261231122700 -0400" stop="20261231125100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230122400 -0400" stop="20261230124800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Jorge, el curioso</title>
     <desc lang="es">Mono en la nieve / ¡En sus marcas, listos, flamencos!</desc>
   </programme>
-  <programme start="20261231125100 -0400" stop="20261231131300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230124800 -0400" stop="20261230130900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Magia de sirenas</title>
     <desc lang="es">Secretos oscuros bajo la escuela</desc>
   </programme>
-  <programme start="20261231131300 -0400" stop="20261231133600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230130900 -0400" stop="20261230133200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">LEGO DREAMZzz</title>
     <desc lang="es">Soñadores perseguidos - Season 1, Episode 3</desc>
   </programme>
-  <programme start="20261231133600 -0400" stop="20261231140000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230133200 -0400" stop="20261230135600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Tres espías sin límite</title>
     <desc lang="es">Catástrofe con los disfraces - Season 8, Episode 6</desc>
   </programme>
-  <programme start="20261231140000 -0400" stop="20261231142400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230135600 -0400" stop="20261230142100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">El diario de Peppa / Juguemos golf / El safari de insectos / Aros / Un día en el parque</desc>
   </programme>
-  <programme start="20261231142400 -0400" stop="20261231144900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230142100 -0400" stop="20261230144600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">El bote salvavidas / La canasta de la suerte / Gelatina / George aprende a ir al baño</desc>
   </programme>
-  <programme start="20261231144900 -0400" stop="20261231145400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230144600 -0400" stop="20261230145100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini Beat Power Rockers</title>
     <desc lang="es">Una canción de carretera</desc>
   </programme>
-  <programme start="20261231145400 -0400" stop="20261231145900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230145100 -0400" stop="20261230145500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini Beat Power Rockers</title>
     <desc lang="es">El dueño del ritmo - Season 2, Episode 70</desc>
   </programme>
-  <programme start="20261231145900 -0400" stop="20261231150400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230145500 -0400" stop="20261230150000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini Beat Power Rockers</title>
     <desc lang="es">El secreto de La Gran Niñera Superiora - Season 4, Episode 8</desc>
   </programme>
-  <programme start="20261231150400 -0400" stop="20261231151600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230150000 -0400" stop="20261230151100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Talking Tom Heroes: Los Superpoderosos</title>
     <desc lang="es">Los movimientos correctos - Season 1, Episode 41</desc>
   </programme>
-  <programme start="20261231151600 -0400" stop="20261231153000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230151100 -0400" stop="20261230152400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mojo Swoptops</title>
     <desc lang="es">Queso a todo dar</desc>
   </programme>
-  <programme start="20261231153000 -0400" stop="20261231154200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230152400 -0400" stop="20261230153700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Karters</title>
     <desc lang="es">Gran bebé - Season 1, Episode 10</desc>
   </programme>
-  <programme start="20261231154200 -0400" stop="20261231160400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230153700 -0400" stop="20261230155900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Winx Club: Vuelve la magia</title>
     <desc lang="es">Bloom oscura - Season 1, Episode 7</desc>
   </programme>
-  <programme start="20261231160400 -0400" stop="20261231161600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230155900 -0400" stop="20261230161100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Topo Gigio</title>
     <desc lang="es">Profesor Cornacchia - Season 1, Episode 37</desc>
   </programme>
-  <programme start="20261231161600 -0400" stop="20261231164100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230161100 -0400" stop="20261230163600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa</title>
     <desc lang="es">La bota de oro - Season 6, Episode 27</desc>
   </programme>
-  <programme start="20261231164100 -0400" stop="20261231170400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230163600 -0400" stop="20261230165900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa</title>
     <desc lang="es">Vacaciones en el sol - Season 6, Episode 12</desc>
   </programme>
-  <programme start="20261231170400 -0400" stop="20261231172800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230165900 -0400" stop="20261230172400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">Viaje a la Luna / Juguemos con el abuelo / Mi pez dorado / Parque de diversiones / Números</desc>
   </programme>
-  <programme start="20261231172800 -0400" stop="20261231175300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230172400 -0400" stop="20261230174900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">Funfair - Season 3, Episode 13</desc>
   </programme>
-  <programme start="20261231175300 -0400" stop="20261231175800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230174900 -0400" stop="20261230175400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini beat power rockers</title>
     <desc lang="es">¡A rockear! - Season 1, Episode 1</desc>
   </programme>
-  <programme start="20261231175800 -0400" stop="20261231180300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230175400 -0400" stop="20261230175900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini Beat Power Rockers</title>
     <desc lang="es">¡Señas para rockear! - Season 4, Episode 9</desc>
   </programme>
-  <programme start="20261231180300 -0400" stop="20261231182800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230175900 -0400" stop="20261230182300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">Walkie Talkies</desc>
   </programme>
-  <programme start="20261231182800 -0400" stop="20261231185200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230182300 -0400" stop="20261230184600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">LEGO DREAMZzz</title>
     <desc lang="es">Dulces sueños - Season 1, Episode 15</desc>
   </programme>
-  <programme start="20261231185200 -0400" stop="20261231191400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230184600 -0400" stop="20261230190800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Shasha y Milo: cortos</title>
     <desc lang="es">Competencia de perros - Season 1, Episode 5</desc>
   </programme>
-  <programme start="20261231191400 -0400" stop="20261231192700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230190800 -0400" stop="20261230192100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mojo Swoptops</title>
     <desc lang="es">Queso a todo dar</desc>
   </programme>
-  <programme start="20261231192700 -0400" stop="20261231193800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230192100 -0400" stop="20261230193200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Karters</title>
     <desc lang="es">Gran bebé - Season 1, Episode 10</desc>
   </programme>
-  <programme start="20261231193800 -0400" stop="20261231200300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230193200 -0400" stop="20261230195700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Academia Unicornio</title>
     <desc lang="es">La multitud equivocada - Season 2, Episode 7</desc>
   </programme>
-  <programme start="20261231200300 -0400" stop="20261231202600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230195700 -0400" stop="20261230202100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Tres espías sin límite</title>
     <desc lang="es">Catástrofe con los disfraces - Season 8, Episode 6</desc>
   </programme>
-  <programme start="20261231202600 -0400" stop="20261231205000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230202100 -0400" stop="20261230204400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Magia de sirenas</title>
     <desc lang="es">Secretos oscuros bajo la escuela</desc>
   </programme>
-  <programme start="20261231205000 -0400" stop="20261231210100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230204400 -0400" stop="20261230205600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Topo Gigio</title>
     <desc lang="es">Tan grande como un ratón - Season 2, Episode 5</desc>
   </programme>
-  <programme start="20261231210100 -0400" stop="20261231212500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230205600 -0400" stop="20261230212100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">El diario de Peppa / Juguemos golf / El safari de insectos / Aros / Un día en el parque</desc>
   </programme>
-  <programme start="20261231212500 -0400" stop="20261231215000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230212100 -0400" stop="20261230214500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">El bote salvavidas / La canasta de la suerte / Gelatina / George aprende a ir al baño</desc>
   </programme>
-  <programme start="20261231215000 -0400" stop="20261231220200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230214500 -0400" stop="20261230215600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mojo Swoptops</title>
     <desc lang="es">Correo de Mojo</desc>
   </programme>
-  <programme start="20261231220200 -0400" stop="20261231221300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230215600 -0400" stop="20261230220700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mojo Swoptops</title>
     <desc lang="es">Mojo rockea</desc>
   </programme>
-  <programme start="20261231221300 -0400" stop="20261231222500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230220700 -0400" stop="20261230221800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mojo Swoptops</title>
     <desc lang="es">Te agarré la cabra - Season 1, Episode 3</desc>
   </programme>
-  <programme start="20261231222500 -0400" stop="20261231223600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230221800 -0400" stop="20261230222900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mojo Swoptops</title>
     <desc lang="es">Queso a todo dar</desc>
   </programme>
-  <programme start="20261231223600 -0400" stop="20261231224100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230222900 -0400" stop="20261230223400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini Beat Power Rockers</title>
     <desc lang="es">Carlos navideño - Season 4, Episode 53</desc>
   </programme>
-  <programme start="20261231224100 -0400" stop="20261231224600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230223400 -0400" stop="20261230223900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">Artes marciales - Season 11, Episode 21</desc>
   </programme>
-  <programme start="20261231224600 -0400" stop="20261231225100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230223900 -0400" stop="20261230224400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">La granja de hormigas de la Doctora Hámster - Season 11, Episode 22</desc>
   </programme>
-  <programme start="20261231225100 -0400" stop="20261231231300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230224400 -0400" stop="20261230230600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Shasha y Milo: cortos</title>
     <desc lang="es">El ascenso del maestro - Season 1, Episode 13</desc>
   </programme>
-  <programme start="20261231231300 -0400" stop="20261231232500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230230600 -0400" stop="20261230231900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Polly Pocket</title>
     <desc lang="es">El Lulufoofoo Switcherooroo flota - Season 5, Episode 8</desc>
   </programme>
-  <programme start="20261231232500 -0400" stop="20261231233700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230231900 -0400" stop="20261230233200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Topo Gigio</title>
     <desc lang="es">Mr Jardín</desc>
   </programme>
-  <programme start="20261231233700 -0400" stop="20261231234900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230233200 -0400" stop="20261230234400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Topo Gigio</title>
     <desc lang="es">La nueva moneda - Season 1, Episode 10</desc>
   </programme>
-  <programme start="20261231234900 -0400" stop="20261231235400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230234400 -0400" stop="20261230234900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini beat power rockers</title>
     <desc lang="es">Canta conmigo - Season 2, Episode 2</desc>
   </programme>
-  <programme start="20261231235400 -0400" stop="20270101005400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230234900 -0400" stop="20261230235300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini Beat Power Rockers</title>
     <desc lang="es">El dueño del ritmo - Season 2, Episode 70</desc>
   </programme>
-  <programme start="20261231235900 -0400" stop="20270101000400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230235300 -0400" stop="20261230235800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini Beat Power Rockers</title>
     <desc lang="es">El darbuka mágico - Season 4, Episode 7</desc>
   </programme>
-  <programme start="20270101000400 -0400" stop="20270101001500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261230235800 -0400" stop="20261231005800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Hello Kitty: Super Style!</title>
     <desc lang="es">El efecto moñiposa - Season 1, Episode 21</desc>
   </programme>
-  <programme start="20270101001500 -0400" stop="20270101002700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20261231235800 -0400" stop="20270101000900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+    <title lang="es">Hello Kitty: Super Style!</title>
+    <desc lang="es">El efecto moñiposa - Season 1, Episode 21</desc>
+  </programme>
+  <programme start="20270101000900 -0400" stop="20270101002200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Hello Kitty: Super Style!</title>
     <desc lang="es">Hipo en el escenario - Season 1, Episode 18</desc>
   </programme>
-  <programme start="20270101002700 -0400" stop="20270101005300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101002200 -0400" stop="20270101004700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">Mummy Pig / Dressing Up / Pancakes / Very Hot Day / Daddy&amp;#039;s Movie Camera</desc>
   </programme>
-  <programme start="20270101005300 -0400" stop="20270101011700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101004700 -0400" stop="20270101011000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">Las escondidas / La guardería / El trabajo de mamá / Lancemos el balón - Season 1, Episode 2</desc>
   </programme>
-  <programme start="20270101011700 -0400" stop="20270101012200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101011000 -0400" stop="20270101011500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">Festival de rompecabezas</desc>
   </programme>
-  <programme start="20270101012200 -0400" stop="20270101013400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101011500 -0400" stop="20270101012700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Héroes y hermanos</title>
     <desc lang="es">Tecnología avanzada - Season 1, Episode 24</desc>
   </programme>
-  <programme start="20270101013400 -0400" stop="20270101014700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101012700 -0400" stop="20270101014000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Héroes y hermanos</title>
     <desc lang="es">El increíble talento de Mo - Season 1, Episode 25</desc>
   </programme>
-  <programme start="20270101014700 -0400" stop="20270101015800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101014000 -0400" stop="20270101015100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Héroes y hermanos</title>
     <desc lang="es">¿Hablas con las plantas? - Season 1, Episode 26</desc>
   </programme>
-  <programme start="20270101015800 -0400" stop="20270101020900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101015100 -0400" stop="20270101020200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Ba da Bean</title>
     <desc lang="es">El aprendiz - Season 1, Episode 50</desc>
   </programme>
-  <programme start="20270101020900 -0400" stop="20270101022000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101020200 -0400" stop="20270101021300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Ba da Bean</title>
     <desc lang="es">El hablófono - Season 1, Episode 51</desc>
   </programme>
-  <programme start="20270101022000 -0400" stop="20270101023200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101021300 -0400" stop="20270101022600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Ba da Bean</title>
     <desc lang="es">El gran desfile - Season 1, Episode 52</desc>
   </programme>
-  <programme start="20270101023200 -0400" stop="20270101024600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101022600 -0400" stop="20270101023900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Metegol Underdogs United</title>
     <desc lang="es">Los dos Kikos</desc>
   </programme>
-  <programme start="20270101024600 -0400" stop="20270101025800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101023900 -0400" stop="20270101025300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Underdogs United</title>
     <desc lang="es">La vitrina de trofeos - Season 1, Episode 5</desc>
   </programme>
-  <programme start="20270101025800 -0400" stop="20270101030900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101025300 -0400" stop="20270101030400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Underdogs United</title>
     <desc lang="es">Los calcetines malolientes - Season 1, Episode 6</desc>
   </programme>
-  <programme start="20270101030900 -0400" stop="20270101033400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101030400 -0400" stop="20270101033000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini Beat Power Rockers</title>
     <desc lang="es">Música de hielo / Una imaginación majestuosa / ¡Sigan a Carlos! / Sr. Calcetino / ¡Olé!</desc>
   </programme>
-  <programme start="20270101033400 -0400" stop="20270101040000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101033000 -0400" stop="20270101035600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini beat power rockers</title>
     <desc lang="es">¡A rockear! - Season 1, Episode 1</desc>
   </programme>
-  <programme start="20270101040000 -0400" stop="20270101042200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101035600 -0400" stop="20270101042000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">¡Agente binky al rescate!</title>
     <desc lang="es">Pezpionaje - Season 2, Episode 41</desc>
   </programme>
-  <programme start="20270101042200 -0400" stop="20270101044500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101042000 -0400" stop="20270101044400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">¡Agente binky al rescate!</title>
     <desc lang="es">El arbol abundante - Season 2, Episode 42</desc>
   </programme>
-  <programme start="20270101044500 -0400" stop="20270101051100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101044400 -0400" stop="20270101050800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini Beat Power Rockers</title>
     <desc lang="es">Música de hielo / Una imaginación majestuosa / ¡Sigan a Carlos! / Sr. Calcetino / ¡Olé!</desc>
   </programme>
-  <programme start="20270101051100 -0400" stop="20270101053500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101050800 -0400" stop="20270101053400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini beat power rockers</title>
     <desc lang="es">¡A rockear! - Season 1, Episode 1</desc>
   </programme>
-  <programme start="20270101053500 -0400" stop="20270101060000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101053400 -0400" stop="20270101060000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini beat power rockers</title>
     <desc lang="es">¡A rockear! - Season 1, Episode 1</desc>
   </programme>
-  <programme start="20270101060000 -0400" stop="20270101062500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101060000 -0400" stop="20270101062600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini beat power rockers</title>
     <desc lang="es">¡A rockear! - Season 1, Episode 1</desc>
   </programme>
-  <programme start="20270101062500 -0400" stop="20270101063800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101062600 -0400" stop="20270101063900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">El mundo de Luna</title>
     <desc lang="es">Brillando - Season 7, Episode 10</desc>
   </programme>
-  <programme start="20270101063800 -0400" stop="20270101070000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101063900 -0400" stop="20270101070100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Jorge, el curioso</title>
     <desc lang="es">Jorge en el desierto / El juego de las texturas</desc>
   </programme>
-  <programme start="20270101070000 -0400" stop="20270101071300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101070100 -0400" stop="20270101071400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Bubble&amp;#039;s Hotel</title>
     <desc lang="es">Burbu-sorpresa</desc>
   </programme>
-  <programme start="20270101071300 -0400" stop="20270101072700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101071400 -0400" stop="20270101072800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Super Wish</title>
     <desc lang="es">Confusión con las piñatas - Season 1, Episode 27</desc>
   </programme>
-  <programme start="20270101072700 -0400" stop="20270101073900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101072800 -0400" stop="20270101073900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Super Wish</title>
     <desc lang="es">Abracadabra - Season 1, Episode 28</desc>
   </programme>
@@ -20701,31 +20761,31 @@
     <title lang="es">Polly Pocket</title>
     <desc lang="es">Estatuas intrigantes El fantasma de la poppera - Season 5, Episode 7</desc>
   </programme>
-  <programme start="20270101075000 -0400" stop="20270101080100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101075000 -0400" stop="20270101080200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Topo Gigio</title>
     <desc lang="es">El juego favorito del abuelo - Season 2, Episode 6</desc>
   </programme>
-  <programme start="20270101080100 -0400" stop="20270101082500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101080200 -0400" stop="20270101082600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Academia Unicornio</title>
     <desc lang="es">La prueba final Parte 1 - Season 2, Episode 8</desc>
   </programme>
-  <programme start="20270101082500 -0400" stop="20270101084800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101082600 -0400" stop="20270101085100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">Tiny Land / Stamps / Digger World / Woolly Hat / Soft Play</desc>
   </programme>
-  <programme start="20270101084800 -0400" stop="20270101091400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101085100 -0400" stop="20270101091500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">Flying a Kite - Season 1, Episode 14</desc>
   </programme>
-  <programme start="20270101091400 -0400" stop="20270101091900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101091500 -0400" stop="20270101092000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">Hobbies</desc>
   </programme>
-  <programme start="20270101091900 -0400" stop="20270101093100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101092000 -0400" stop="20270101093300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Talking Tom Heroes: Los Superpoderosos</title>
     <desc lang="es">After That Orb - Season 1, Episode 17</desc>
   </programme>
-  <programme start="20270101093100 -0400" stop="20270101094400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101093300 -0400" stop="20270101094400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Talking Tom Heroes: Los Superpoderosos</title>
     <desc lang="es">No Show and Tell - Season 1, Episode 18</desc>
   </programme>
@@ -20733,297 +20793,301 @@
     <title lang="es">Zuk la brujita</title>
     <desc lang="es">El viento Zef - Season 1, Episode 12</desc>
   </programme>
-  <programme start="20270101095500 -0400" stop="20270101101700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101095500 -0400" stop="20270101101600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">LEGO DREAMZzz</title>
     <desc lang="es">Desempeño de altura - Season 1, Episode 5</desc>
   </programme>
-  <programme start="20270101101700 -0400" stop="20270101103000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101101600 -0400" stop="20270101102900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Hello Kitty: Super Style!</title>
     <desc lang="es">Día de la amistad - Season 1, Episode 2</desc>
   </programme>
-  <programme start="20270101103000 -0400" stop="20270101104400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101102900 -0400" stop="20270101104200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Hello Kitty: Super Style!</title>
     <desc lang="es">La leyenda de diente dulce - Season 1, Episode 9</desc>
   </programme>
-  <programme start="20270101104400 -0400" stop="20270101110000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101104200 -0400" stop="20270101105700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa: las botas doradas</title>
   </programme>
-  <programme start="20270101110000 -0400" stop="20270101111200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101105700 -0400" stop="20270101110800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">La Navidad de Peppa</title>
   </programme>
-  <programme start="20270101111200 -0400" stop="20270101113300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101110800 -0400" stop="20270101113000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Una Navidad villanesca</title>
   </programme>
-  <programme start="20270101113300 -0400" stop="20270101113500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101113000 -0400" stop="20270101113200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">7 Chances Para</title>
     <desc lang="es">7 chances para presentarse: protagonizado por Sabrina</desc>
   </programme>
-  <programme start="20270101113500 -0400" stop="20270101114000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101113200 -0400" stop="20270101113700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">Piano Lesson - Season 11, Episode 32</desc>
   </programme>
-  <programme start="20270101114000 -0400" stop="20270101120300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101113700 -0400" stop="20270101120100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">La magia de los vegetales / La casa de papá cerdito / Baloncesto / Hay que compartir / La to</desc>
   </programme>
-  <programme start="20270101120300 -0400" stop="20270101122700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101120100 -0400" stop="20270101122600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">La tienda del señor zorro / Sombras / El día de los países / Un día lluvioso / Un nuevo cone</desc>
   </programme>
-  <programme start="20270101122700 -0400" stop="20270101125100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101122600 -0400" stop="20270101125000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Jorge, el curioso</title>
     <desc lang="es">Jorge en el desierto / El juego de las texturas</desc>
   </programme>
-  <programme start="20270101125100 -0400" stop="20270101131300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101125000 -0400" stop="20270101131200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Magia de sirenas</title>
     <desc lang="es">Episodio 4 - Season 1, Episode 4</desc>
   </programme>
-  <programme start="20270101131300 -0400" stop="20270101133600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101131200 -0400" stop="20270101133500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">LEGO DREAMZzz</title>
     <desc lang="es">La fragua de ensueño - Season 1, Episode 4</desc>
   </programme>
-  <programme start="20270101133600 -0400" stop="20270101140000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101133500 -0400" stop="20270101135900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Tres espías sin límite</title>
     <desc lang="es">Un mundo de queso - Season 8, Episode 7</desc>
   </programme>
-  <programme start="20270101140000 -0400" stop="20270101142400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101135900 -0400" stop="20270101142300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">Revisión médica / La patineta / Escalando montañas / El barco de la policía / El tractor</desc>
   </programme>
-  <programme start="20270101142400 -0400" stop="20270101144900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101142300 -0400" stop="20270101144800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">Navidad en Australia / Los juegos de invierno / Fiesta submarina / La casa club / Club de de</desc>
   </programme>
-  <programme start="20270101144900 -0400" stop="20270101145400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101144800 -0400" stop="20270101145300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini Beat Power Rockers</title>
     <desc lang="es">Un minigigante - Season 4, Episode 58</desc>
   </programme>
-  <programme start="20270101145400 -0400" stop="20270101145900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101145300 -0400" stop="20270101145800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini Beat Power Rockers</title>
     <desc lang="es">El misterio de los auriculares - Season 2, Episode 71</desc>
   </programme>
-  <programme start="20270101145900 -0400" stop="20270101150400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101145800 -0400" stop="20270101150200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini beat power rockers</title>
     <desc lang="es">¡A rockear! - Season 1, Episode 1</desc>
   </programme>
-  <programme start="20270101150400 -0400" stop="20270101151600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101150200 -0400" stop="20270101151500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Talking Tom Heroes: Los Superpoderosos</title>
     <desc lang="es">Ginger se entera - Season 1, Episode 42</desc>
   </programme>
-  <programme start="20270101151600 -0400" stop="20270101153000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101151500 -0400" stop="20270101152800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mojo Swoptops</title>
     <desc lang="es">OVNI - Season 1, Episode 5</desc>
   </programme>
-  <programme start="20270101153000 -0400" stop="20270101154200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101152800 -0400" stop="20270101153900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Karters</title>
     <desc lang="es">Cantar a todo volumen - Season 1, Episode 11</desc>
   </programme>
-  <programme start="20270101154200 -0400" stop="20270101160400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101153900 -0400" stop="20270101160100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Winx Club: Vuelve la magia</title>
     <desc lang="es">Hadas del rock - Season 1, Episode 8</desc>
   </programme>
-  <programme start="20270101160400 -0400" stop="20270101161600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101160100 -0400" stop="20270101161400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Topo Gigio</title>
     <desc lang="es">¡No te vayas Bob! - Season 1, Episode 38</desc>
   </programme>
-  <programme start="20270101161600 -0400" stop="20270101164100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101161400 -0400" stop="20270101163800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">Tiny Land / Stamps / Digger World / Woolly Hat / Soft Play</desc>
   </programme>
-  <programme start="20270101164100 -0400" stop="20270101170400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101163800 -0400" stop="20270101170100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">Flying a Kite - Season 1, Episode 14</desc>
   </programme>
-  <programme start="20270101170400 -0400" stop="20270101172800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101170100 -0400" stop="20270101172600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">La magia de los vegetales / La casa de papá cerdito / Baloncesto / Hay que compartir / La to</desc>
   </programme>
-  <programme start="20270101172800 -0400" stop="20270101175300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101172600 -0400" stop="20270101175100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">La tienda del señor zorro / Sombras / El día de los países / Un día lluvioso / Un nuevo cone</desc>
   </programme>
-  <programme start="20270101175300 -0400" stop="20270101175800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101175100 -0400" stop="20270101175600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini Beat Power Rockers</title>
     <desc lang="es">Origami musical - Season 4, Episode 11</desc>
   </programme>
-  <programme start="20270101175800 -0400" stop="20270101180300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101175600 -0400" stop="20270101180100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini beat power rockers</title>
     <desc lang="es">¡A rockear! - Season 1, Episode 1</desc>
   </programme>
-  <programme start="20270101180300 -0400" stop="20270101182800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101180100 -0400" stop="20270101182600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">La oficina de Peppa</desc>
   </programme>
-  <programme start="20270101182800 -0400" stop="20270101185200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101182600 -0400" stop="20270101184900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">LEGO DREAMZzz</title>
     <desc lang="es">El soñador digno - Season 1, Episode 16</desc>
   </programme>
-  <programme start="20270101185200 -0400" stop="20270101191400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101184900 -0400" stop="20270101191100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Shasha y Milo: cortos</title>
     <desc lang="es">Gatos de reserva - Season 1, Episode 6</desc>
   </programme>
-  <programme start="20270101191400 -0400" stop="20270101192700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101191100 -0400" stop="20270101192300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mojo Swoptops</title>
     <desc lang="es">OVNI - Season 1, Episode 5</desc>
   </programme>
-  <programme start="20270101192700 -0400" stop="20270101193800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101192300 -0400" stop="20270101193500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Karters</title>
     <desc lang="es">Cantar a todo volumen - Season 1, Episode 11</desc>
   </programme>
-  <programme start="20270101193800 -0400" stop="20270101200300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101193500 -0400" stop="20270101195900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Academia Unicornio</title>
     <desc lang="es">La prueba final Parte 1 - Season 2, Episode 8</desc>
   </programme>
-  <programme start="20270101200300 -0400" stop="20270101202600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101195900 -0400" stop="20270101202200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Tres espías sin límite</title>
     <desc lang="es">Un mundo de queso - Season 8, Episode 7</desc>
   </programme>
-  <programme start="20270101202600 -0400" stop="20270101205000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101202200 -0400" stop="20270101204600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Magia de sirenas</title>
     <desc lang="es">Episodio 4 - Season 1, Episode 4</desc>
   </programme>
-  <programme start="20270101205000 -0400" stop="20270101210100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101204600 -0400" stop="20270101205800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Topo Gigio</title>
     <desc lang="es">El juego favorito del abuelo - Season 2, Episode 6</desc>
   </programme>
-  <programme start="20270101210100 -0400" stop="20270101212500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101205800 -0400" stop="20270101212200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">Revisión médica / La patineta / Escalando montañas / El barco de la policía / El tractor</desc>
   </programme>
-  <programme start="20270101212500 -0400" stop="20270101215000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101212200 -0400" stop="20270101214700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">Navidad en Australia / Los juegos de invierno / Fiesta submarina / La casa club / Club de de</desc>
   </programme>
-  <programme start="20270101215000 -0400" stop="20270101220600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101214700 -0400" stop="20270101220200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa: las botas doradas</title>
   </programme>
-  <programme start="20270101220600 -0400" stop="20270101221800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101220200 -0400" stop="20270101221200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">La Navidad de Peppa</title>
   </programme>
-  <programme start="20270101221800 -0400" stop="20270101223900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101221200 -0400" stop="20270101223200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Una Navidad villanesca</title>
   </programme>
-  <programme start="20270101223900 -0400" stop="20270101224100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101223200 -0400" stop="20270101223400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">7 Chances Para</title>
     <desc lang="es">7 chances para presentarse: protagonizado por Sabrina</desc>
   </programme>
-  <programme start="20270101224100 -0400" stop="20270101224600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101223400 -0400" stop="20270101223900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">Zona de juegos para los grandes - Season 11, Episode 23</desc>
   </programme>
-  <programme start="20270101224600 -0400" stop="20270101225100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101223900 -0400" stop="20270101224400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">¡Corre, papá, corre! - Season 11, Episode 24</desc>
   </programme>
-  <programme start="20270101225100 -0400" stop="20270101231300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101224400 -0400" stop="20270101230600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Shasha y Milo: cortos</title>
     <desc lang="es">El origen (Gato al futuro)</desc>
   </programme>
-  <programme start="20270101231300 -0400" stop="20270101232500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101230600 -0400" stop="20270101231900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Polly Pocket</title>
     <desc lang="es">Estatuas intrigantes El fantasma de la poppera - Season 5, Episode 7</desc>
   </programme>
-  <programme start="20270101232500 -0400" stop="20270101233700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101231900 -0400" stop="20270101233000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Topo Gigio</title>
     <desc lang="es">El cometa - Season 1, Episode 11</desc>
   </programme>
-  <programme start="20270101233700 -0400" stop="20270101234900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101233000 -0400" stop="20270101234300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Topo Gigio</title>
     <desc lang="es">El diario secreto de Zoe - Season 1, Episode 12</desc>
   </programme>
-  <programme start="20270101234900 -0400" stop="20270101235400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101234300 -0400" stop="20270101234800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini Beat Power Rockers</title>
     <desc lang="es">El día de los deportes - Season 2, Episode 3</desc>
   </programme>
-  <programme start="20270101235400 -0400" stop="20270102005400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101234800 -0400" stop="20270101235300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini Beat Power Rockers</title>
     <desc lang="es">El misterio de los auriculares - Season 2, Episode 71</desc>
   </programme>
-  <programme start="20270101235900 -0400" stop="20270102000400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101235300 -0400" stop="20270101235800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini Beat Power Rockers</title>
     <desc lang="es">El secreto de La Gran Niñera Superiora - Season 4, Episode 8</desc>
   </programme>
-  <programme start="20270102000400 -0400" stop="20270102001500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101235800 -0400" stop="20270102000900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Hello Kitty: Super Style!</title>
     <desc lang="es">El gran espectáculo de D.B. - Season 1, Episode 46</desc>
   </programme>
-  <programme start="20270102001500 -0400" stop="20270102002700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270101235800 -0400" stop="20270102005800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+    <title lang="es">Hello Kitty: Super Style!</title>
+    <desc lang="es">El gran espectáculo de D.B. - Season 1, Episode 46</desc>
+  </programme>
+  <programme start="20270102000900 -0400" stop="20270102002200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Hello Kitty: Super Style!</title>
     <desc lang="es">Frido diminuta - Season 1, Episode 24</desc>
   </programme>
-  <programme start="20270102002700 -0400" stop="20270102005300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270102002200 -0400" stop="20270102004700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">Papá pierde sus gafas - Season 1, Episode 5</desc>
   </programme>
-  <programme start="20270102005300 -0400" stop="20270102011700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270102004700 -0400" stop="20270102011000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">Gardening / Mummy Pig&amp;#039;s Birthday / Thunderstorm / Tidying Up / Mr. Dinosaur Is Los</desc>
   </programme>
-  <programme start="20270102011700 -0400" stop="20270102012200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270102011000 -0400" stop="20270102011500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Peppa Pig</title>
     <desc lang="es">Hobbies</desc>
   </programme>
-  <programme start="20270102012200 -0400" stop="20270102013400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270102011500 -0400" stop="20270102012700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Héroes y hermanos</title>
     <desc lang="es">Hermano e hijo - Season 1, Episode 1</desc>
   </programme>
-  <programme start="20270102013400 -0400" stop="20270102014700 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270102012700 -0400" stop="20270102014000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Héroes y hermanos</title>
     <desc lang="es">Medio hermano - Season 1, Episode 27</desc>
   </programme>
-  <programme start="20270102014700 -0400" stop="20270102015800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270102014000 -0400" stop="20270102015100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Héroes y hermanos</title>
     <desc lang="es">Hermano e hijo - Season 1, Episode 1</desc>
   </programme>
-  <programme start="20270102015800 -0400" stop="20270102020900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270102015100 -0400" stop="20270102020200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Ba da Bean</title>
     <desc lang="es">Sonriendo con los ojos - Season 1, Episode 1</desc>
   </programme>
-  <programme start="20270102020900 -0400" stop="20270102022000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270102020200 -0400" stop="20270102021300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Ba da Bean</title>
     <desc lang="es">La búsqueda de la silla - Season 1, Episode 2</desc>
   </programme>
-  <programme start="20270102022000 -0400" stop="20270102023200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270102021300 -0400" stop="20270102022600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Ba da Bean</title>
     <desc lang="es">Nuevo York - Season 1, Episode 3</desc>
   </programme>
-  <programme start="20270102023200 -0400" stop="20270102024600 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270102022600 -0400" stop="20270102023900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Underdogs United</title>
     <desc lang="es">Demasiado entusiasmo - Season 1, Episode 7</desc>
   </programme>
-  <programme start="20270102024600 -0400" stop="20270102025800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270102023900 -0400" stop="20270102030100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Underdogs United</title>
     <desc lang="es">La leyenda del goleador - Season 1, Episode 8</desc>
   </programme>
-  <programme start="20270102025800 -0400" stop="20270102030900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270102030100 -0400" stop="20270102031200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Underdogs United</title>
     <desc lang="es">El doctor malvado - Season 1, Episode 9</desc>
   </programme>
-  <programme start="20270102030900 -0400" stop="20270102033400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270102031200 -0400" stop="20270102033400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini beat power rockers</title>
     <desc lang="es">¡A rockear! - Season 1, Episode 1</desc>
   </programme>
-  <programme start="20270102033400 -0400" stop="20270102040000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270102033400 -0400" stop="20270102035900 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini beat power rockers</title>
     <desc lang="es">¡A rockear! - Season 1, Episode 1</desc>
   </programme>
-  <programme start="20270102040000 -0400" stop="20270102042200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270102035900 -0400" stop="20270102042400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">¡Agente binky al rescate!</title>
     <desc lang="es">El asunto de la silla - Season 3, Episode 34</desc>
   </programme>
-  <programme start="20270102042200 -0400" stop="20270102044500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270102042400 -0400" stop="20270102044800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">¡Agente binky al rescate!</title>
     <desc lang="es">El sillón más cómodo / Mascotas espaciales</desc>
   </programme>
-  <programme start="20270102044500 -0400" stop="20270102051100 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270102044800 -0400" stop="20270102050800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini beat power rockers</title>
     <desc lang="es">¡A rockear! - Season 1, Episode 1</desc>
   </programme>
-  <programme start="20270102051100 -0400" stop="20270102053500 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270102050800 -0400" stop="20270102053400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini beat power rockers</title>
     <desc lang="es">¡A rockear! - Season 1, Episode 1</desc>
   </programme>
-  <programme start="20270102053500 -0400" stop="20270102060000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
+  <programme start="20270102053400 -0400" stop="20270102060000 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Mini beat power rockers</title>
     <desc lang="es">¡A rockear! - Season 1, Episode 1</desc>
   </programme>
@@ -21169,7 +21233,7 @@
   </programme>
   <programme start="20270102153000 -0400" stop="20270102154200 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Karters</title>
-    <desc lang="es">Una situación pegajosa - Season 1, Episode 12</desc>
+    <desc lang="es">El gran corazón de Reesy - Season 1, Episode 9</desc>
   </programme>
   <programme start="20270102154200 -0400" stop="20270102160400 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Winx Club: Vuelve la magia</title>
@@ -21208,7 +21272,7 @@
   </programme>
   <programme start="20270102192700 -0400" stop="20270102193800 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Karters</title>
-    <desc lang="es">Una situación pegajosa - Season 1, Episode 12</desc>
+    <desc lang="es">El gran corazón de Reesy - Season 1, Episode 9</desc>
   </programme>
   <programme start="20270102193800 -0400" stop="20270102200300 -0400" channel="ontvtonight-69047730-discovery-kids-latin-america">
     <title lang="es">Academia Unicornio</title>
@@ -24867,11 +24931,11 @@
     <title lang="es">Mickey Mouse Funhouse</title>
     <desc lang="es">Troll Trouble/The Sunny Gulch Games</desc>
   </programme>
-  <programme start="20270101234000 -0400" stop="20270102000500 -0400" channel="ontvtonight-69045063-disney-jr-sd-east">
+  <programme start="20270101234000 -0400" stop="20270102004000 -0400" channel="ontvtonight-69045063-disney-jr-sd-east">
     <title lang="es">Mickey Mouse Funhouse</title>
     <desc lang="es">Saving Major Green! / Minnie Safari - Season 3, Episode 5</desc>
   </programme>
-  <programme start="20270101234000 -0400" stop="20270102004000 -0400" channel="ontvtonight-69045063-disney-jr-sd-east">
+  <programme start="20270101234000 -0400" stop="20270102000500 -0400" channel="ontvtonight-69045063-disney-jr-sd-east">
     <title lang="es">Mickey Mouse Funhouse</title>
     <desc lang="es">Saving Major Green! / Minnie Safari - Season 3, Episode 5</desc>
   </programme>
@@ -26991,7 +27055,7 @@
     <desc lang="es">Autodestruccion/ Demencia Con Armas</desc>
   </programme>
   <programme start="20270102110000 -0400" stop="20270102130000 -0400" channel="ontvtonight-69046887-universo-east">
-    <title lang="es">Desfile de Las Rosas</title>
+    <title lang="es">Desfile de las Rosas</title>
   </programme>
   <programme start="20270102130000 -0400" stop="20270102140000 -0400" channel="ontvtonight-69046887-universo-east">
     <title lang="es">Lo que callamos las mujeres</title>
@@ -27054,6 +27118,7 @@
   </programme>
   <programme start="20261230050000 -0400" stop="20261230060000 -0400" channel="ontvtonight-69038546-wkaq-punto-2">
     <title lang="es">La mesa caliente</title>
+    <desc lang="es">El presente y futuro de Pablo Lyle - Season 2026, Episode 229</desc>
   </programme>
   <programme start="20261230060000 -0400" stop="20261230070000 -0400" channel="ontvtonight-69038546-wkaq-punto-2">
     <title lang="es">Comienza el día con la pastora Wanda Rolon</title>
@@ -27114,6 +27179,7 @@
   </programme>
   <programme start="20261230170000 -0400" stop="20261230180000 -0400" channel="ontvtonight-69038546-wkaq-punto-2">
     <title lang="es">La mesa caliente</title>
+    <desc lang="es">12-30-2026 - Season 2026, Episode 230</desc>
   </programme>
   <programme start="20261230180000 -0400" stop="20261230190000 -0400" channel="ontvtonight-69038546-wkaq-punto-2">
     <title lang="es">Caso Cerrado</title>
@@ -27126,6 +27192,7 @@
   </programme>
   <programme start="20261230220000 -0400" stop="20261230223000 -0400" channel="ontvtonight-69038546-wkaq-punto-2">
     <title lang="es">Noticias Telemundo</title>
+    <desc lang="es">12-30-2026 - Season 2026, Episode 282</desc>
   </programme>
   <programme start="20261230223000 -0400" stop="20261230233000 -0400" channel="ontvtonight-69038546-wkaq-punto-2">
     <title lang="es">La Doña</title>
@@ -27156,6 +27223,7 @@
   </programme>
   <programme start="20261231050000 -0400" stop="20261231060000 -0400" channel="ontvtonight-69038546-wkaq-punto-2">
     <title lang="es">La mesa caliente</title>
+    <desc lang="es">12-30-2026 - Season 2026, Episode 230</desc>
   </programme>
   <programme start="20261231060000 -0400" stop="20261231070000 -0400" channel="ontvtonight-69038546-wkaq-punto-2">
     <title lang="es">Comienza el día con la pastora Wanda Rolon</title>
@@ -27216,6 +27284,7 @@
   </programme>
   <programme start="20261231170000 -0400" stop="20261231180000 -0400" channel="ontvtonight-69038546-wkaq-punto-2">
     <title lang="es">La mesa caliente</title>
+    <desc lang="es">12-31-2026 - Season 2026, Episode 231</desc>
   </programme>
   <programme start="20261231180000 -0400" stop="20261231190000 -0400" channel="ontvtonight-69038546-wkaq-punto-2">
     <title lang="es">Caso Cerrado</title>
@@ -27231,6 +27300,7 @@
   </programme>
   <programme start="20261231220000 -0400" stop="20261231223000 -0400" channel="ontvtonight-69038546-wkaq-punto-2">
     <title lang="es">Noticias Telemundo</title>
+    <desc lang="es">12-31-2026 - Season 2026, Episode 283</desc>
   </programme>
   <programme start="20261231223000 -0400" stop="20261231233000 -0400" channel="ontvtonight-69038546-wkaq-punto-2">
     <title lang="es">La Doña</title>
@@ -27261,6 +27331,7 @@
   </programme>
   <programme start="20270101050000 -0400" stop="20270101060000 -0400" channel="ontvtonight-69038546-wkaq-punto-2">
     <title lang="es">La mesa caliente</title>
+    <desc lang="es">12-31-2026 - Season 2026, Episode 231</desc>
   </programme>
   <programme start="20270101060000 -0400" stop="20270101070000 -0400" channel="ontvtonight-69038546-wkaq-punto-2">
     <title lang="es">Comienza el día con la pastora Wanda Rolon</title>
@@ -27321,6 +27392,7 @@
   </programme>
   <programme start="20270101170000 -0400" stop="20270101180000 -0400" channel="ontvtonight-69038546-wkaq-punto-2">
     <title lang="es">La mesa caliente</title>
+    <desc lang="es">01-01-2027 - Season 2027, Episode 1</desc>
   </programme>
   <programme start="20270101180000 -0400" stop="20270101190000 -0400" channel="ontvtonight-69038546-wkaq-punto-2">
     <title lang="es">Caso Cerrado</title>
@@ -27336,6 +27408,7 @@
   </programme>
   <programme start="20270101220000 -0400" stop="20270101223000 -0400" channel="ontvtonight-69038546-wkaq-punto-2">
     <title lang="es">Noticias Telemundo</title>
+    <desc lang="es">01-01-2027 - Season 2027, Episode 1</desc>
   </programme>
   <programme start="20270101223000 -0400" stop="20270101233000 -0400" channel="ontvtonight-69038546-wkaq-punto-2">
     <title lang="es">La Doña</title>
@@ -27349,19 +27422,22 @@
   <programme start="20270102003000 -0400" stop="20270102013000 -0400" channel="ontvtonight-69038546-wkaq-punto-2">
     <title lang="es">Mi Familia Perfecta</title>
   </programme>
-  <programme start="20261230225500 -0400" stop="20261231003000 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
+  <programme start="20261230225500 -0400" stop="20261231003500 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
     <title lang="es">Reyes contra Santa</title>
   </programme>
-  <programme start="20261231003000 -0400" stop="20261231013000 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
+  <programme start="20261231003500 -0400" stop="20261231013500 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
     <title lang="es">Días de cine</title>
     <desc lang="es">- Season 1, Episode 31</desc>
   </programme>
-  <programme start="20261231013000 -0400" stop="20261231023000 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
-    <title lang="es">Telediario matinal</title>
+  <programme start="20261231013500 -0400" stop="20261231020000 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
+    <title lang="es">Desposados: Making Of</title>
+    <desc lang="es">Episode 1</desc>
+  </programme>
+  <programme start="20261231020000 -0400" stop="20261231023000 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
+    <title lang="es">Telediario Matinal</title>
   </programme>
   <programme start="20261231023000 -0400" stop="20261231043500 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
     <title lang="es">La hora de la 1</title>
-    <desc lang="es">- Season 2027, Episode 62</desc>
   </programme>
   <programme start="20261231043500 -0400" stop="20261231082000 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
     <title lang="es">Mañaneros 360</title>
@@ -27392,7 +27468,7 @@
   </programme>
   <programme start="20261231115000 -0400" stop="20261231125500 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
     <title lang="es">El cazador</title>
-    <desc lang="es">Episode 97 - Season 1, Episode 49</desc>
+    <desc lang="es">Episode 99 - Season 1, Episode 50</desc>
   </programme>
   <programme start="20261231125500 -0400" stop="20261231134000 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
     <title lang="es">Saber y ganar</title>
@@ -27400,7 +27476,7 @@
   </programme>
   <programme start="20261231134000 -0400" stop="20261231134500 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
     <title lang="es">Esto Es España</title>
-    <desc lang="es">Albarracin / Cangas de Onis</desc>
+    <desc lang="es">Cangas de Onis</desc>
   </programme>
   <programme start="20261231134500 -0400" stop="20261231143000 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
     <title lang="es">Malas Lenguas</title>
@@ -27412,7 +27488,7 @@
     <title lang="es">Telediario 2</title>
   </programme>
   <programme start="20261231154500 -0400" stop="20261231155500 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
-    <title lang="es">Teledeporte 1</title>
+    <title lang="es">Teledeporte 2</title>
   </programme>
   <programme start="20261231155500 -0400" stop="20261231162500 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
     <title lang="es">Cifras y letras</title>
@@ -27424,24 +27500,24 @@
     <title lang="es">Valle Salvaje</title>
     <desc lang="es">- Season 3, Episode 184</desc>
   </programme>
-  <programme start="20261231174500 -0400" stop="20261231185000 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
+  <programme start="20261231174500 -0400" stop="20261231184500 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
     <title lang="es">La Promesa</title>
   </programme>
-  <programme start="20261231185000 -0400" stop="20261231193500 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
+  <programme start="20261231184500 -0400" stop="20261231193000 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
     <title lang="es">De Tapas Por España</title>
     <desc lang="es">Logroño: ciudad noble y tierra de vinos</desc>
   </programme>
-  <programme start="20261231193500 -0400" stop="20261231200000 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
+  <programme start="20261231193000 -0400" stop="20261231200000 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
     <title lang="es">Aquí la tierra</title>
   </programme>
   <programme start="20261231200000 -0400" stop="20261231203000 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
-    <title lang="es">Noticias 24 Horas Telediario Internacional</title>
+    <title lang="es">TD Internacional 24 Horas</title>
   </programme>
-  <programme start="20261231203000 -0400" stop="20261231210300 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
+  <programme start="20261231203000 -0400" stop="20261231210400 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
     <title lang="es">Viaje al centro de la tele</title>
-    <desc lang="es">Los reyes del popurri</desc>
+    <desc lang="es">Historia De Una Canción (Clásicos) - Season 20, Episode 1</desc>
   </programme>
-  <programme start="20261231210300 -0400" stop="20261231213500 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
+  <programme start="20261231210400 -0400" stop="20261231213500 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
     <title lang="es">Viaje al centro de la tele</title>
     <desc lang="es">70 Reyes De Las Versiones (1ª Parte) - Season 19, Episode 4</desc>
   </programme>
@@ -27491,7 +27567,7 @@
   </programme>
   <programme start="20270101100000 -0400" stop="20270101110000 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
     <title lang="es">Un país mágico</title>
-    <desc lang="es">Castellón - Season 4, Episode 12</desc>
+    <desc lang="es">Jaén - Season 4, Episode 4</desc>
   </programme>
   <programme start="20270101100500 -0400" stop="20270101110500 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
     <title lang="es">Feliz 2027</title>
@@ -27507,7 +27583,7 @@
   </programme>
   <programme start="20270101120000 -0400" stop="20270101130000 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
     <title lang="es">El cazador</title>
-    <desc lang="es">Episode 97 - Season 1, Episode 49</desc>
+    <desc lang="es">Episode 53 - Season 1, Episode 53</desc>
   </programme>
   <programme start="20270101130000 -0400" stop="20270101141500 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
     <title lang="es">Saber y ganar</title>
@@ -27562,7 +27638,7 @@
   </programme>
   <programme start="20270101203000 -0400" stop="20270101212000 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
     <title lang="es">Cifras y letras</title>
-    <desc lang="es">Especial Año Nuevo</desc>
+    <desc lang="es">Especial - Año Nuevo</desc>
   </programme>
   <programme start="20270101212000 -0400" stop="20270101225000 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
     <title lang="es">Cuñados</title>
@@ -27578,11 +27654,17 @@
   <programme start="20270101225000 -0400" stop="20270101235000 -0400" channel="ontvtonight-69047760-tve-internacional-north-south-america">
     <title lang="es">Lo nunca visto</title>
   </programme>
-  <programme start="20261230230000 -0400" stop="20261231015500 -0400" channel="ontvtonight-1473777738-a3cine">
-    <title lang="es">Los más</title>
+  <programme start="20261230221500 -0400" stop="20261231000500 -0400" channel="ontvtonight-1473777738-a3cine">
+    <title lang="es">Mi hija Hildergart</title>
   </programme>
-  <programme start="20261231015500 -0400" stop="20261231050500 -0400" channel="ontvtonight-1473777738-a3cine">
-    <title lang="es">Espejo Público</title>
+  <programme start="20261231000500 -0400" stop="20261231014000 -0400" channel="ontvtonight-1473777738-a3cine">
+    <title lang="es">A los que aman</title>
+  </programme>
+  <programme start="20261231014000 -0400" stop="20261231031500 -0400" channel="ontvtonight-1473777738-a3cine">
+    <title lang="es">Triage</title>
+  </programme>
+  <programme start="20261231031500 -0400" stop="20261231050500 -0400" channel="ontvtonight-1473777738-a3cine">
+    <title lang="es">El grito en el cielo</title>
   </programme>
   <programme start="20261231050500 -0400" stop="20261231070500 -0400" channel="ontvtonight-1473777738-a3cine">
     <title lang="es">Como un Relámpago</title>
@@ -27614,14 +27696,11 @@
   <programme start="20261231204000 -0400" stop="20261231223000 -0400" channel="ontvtonight-1473777738-a3cine">
     <title lang="es">Aunque tú no lo sepas</title>
   </programme>
-  <programme start="20261231223000 -0400" stop="20261231231500 -0400" channel="ontvtonight-1473777738-a3cine">
+  <programme start="20261231223000 -0400" stop="20270101001500 -0400" channel="ontvtonight-1473777738-a3cine">
     <title lang="es">Segundo asalto</title>
   </programme>
-  <programme start="20261231231500 -0400" stop="20270101001500 -0400" channel="ontvtonight-1473777738-a3cine">
-    <title lang="es">Noticias de la Mañana</title>
-  </programme>
-  <programme start="20261231231500 -0400" stop="20270101001500 -0400" channel="ontvtonight-1473777738-a3cine">
-    <title lang="es">Noticias de la Mañana</title>
+  <programme start="20261231223000 -0400" stop="20261231233000 -0400" channel="ontvtonight-1473777738-a3cine">
+    <title lang="es">Segundo asalto</title>
   </programme>
   <programme start="20270101001500 -0400" stop="20270101014500 -0400" channel="ontvtonight-1473777738-a3cine">
     <title lang="es">Bandera Negra</title>
@@ -27665,10 +27744,10 @@
   <programme start="20270101221000 -0400" stop="20270101234000 -0400" channel="ontvtonight-1473777738-a3cine">
     <title lang="es">Amor bajo cero</title>
   </programme>
-  <programme start="20270101234000 -0400" stop="20270102014000 -0400" channel="ontvtonight-1473777738-a3cine">
+  <programme start="20270101234000 -0400" stop="20270102004000 -0400" channel="ontvtonight-1473777738-a3cine">
     <title lang="es">Los años bárbaros</title>
   </programme>
-  <programme start="20270101234000 -0400" stop="20270102004000 -0400" channel="ontvtonight-1473777738-a3cine">
+  <programme start="20270101234000 -0400" stop="20270102014000 -0400" channel="ontvtonight-1473777738-a3cine">
     <title lang="es">Los años bárbaros</title>
   </programme>
   <programme start="20270102014000 -0400" stop="20270102032500 -0400" channel="ontvtonight-1473777738-a3cine">
@@ -27677,14 +27756,38 @@
   <programme start="20270102032500 -0400" stop="20270102051000 -0400" channel="ontvtonight-1473777738-a3cine">
     <title lang="es">Isla bonita</title>
   </programme>
-  <programme start="20270102051000 -0400" stop="20270102071000 -0400" channel="ontvtonight-1473777738-a3cine">
+  <programme start="20270102051000 -0400" stop="20270102070000 -0400" channel="ontvtonight-1473777738-a3cine">
     <title lang="es">Tramontana</title>
   </programme>
-  <programme start="20270102071000 -0400" stop="20270102120000 -0400" channel="ontvtonight-1473777738-a3cine">
-    <title lang="es">Será anunciado</title>
+  <programme start="20270102070000 -0400" stop="20270102083000 -0400" channel="ontvtonight-1473777738-a3cine">
+    <title lang="es">Bwana</title>
   </programme>
-  <programme start="20270102120000 -0400" stop="20270102130000 -0400" channel="ontvtonight-1473777738-a3cine">
-    <title lang="es">Será anunciado</title>
+  <programme start="20270102083000 -0400" stop="20270102102000 -0400" channel="ontvtonight-1473777738-a3cine">
+    <title lang="es">Héctor</title>
+  </programme>
+  <programme start="20270102102000 -0400" stop="20270102122500 -0400" channel="ontvtonight-1473777738-a3cine">
+    <title lang="es">La niña de tus ojos</title>
+  </programme>
+  <programme start="20270102122500 -0400" stop="20270102135500 -0400" channel="ontvtonight-1473777738-a3cine">
+    <title lang="es">Amor bajo cero</title>
+  </programme>
+  <programme start="20270102135500 -0400" stop="20270102154500 -0400" channel="ontvtonight-1473777738-a3cine">
+    <title lang="es">El penalti más largo del mundo</title>
+  </programme>
+  <programme start="20270102154500 -0400" stop="20270102172000 -0400" channel="ontvtonight-1473777738-a3cine">
+    <title lang="es">Atraco a las Tres... y Media</title>
+  </programme>
+  <programme start="20270102172000 -0400" stop="20270102190000 -0400" channel="ontvtonight-1473777738-a3cine">
+    <title lang="es">Los flamencos</title>
+  </programme>
+  <programme start="20270102190000 -0400" stop="20270102204000 -0400" channel="ontvtonight-1473777738-a3cine">
+    <title lang="es">¿Por Qué Se Frotan las Patitas?</title>
+  </programme>
+  <programme start="20270102204000 -0400" stop="20270102222500 -0400" channel="ontvtonight-1473777738-a3cine">
+    <title lang="es">La gran aventura de mortadelo y filemon</title>
+  </programme>
+  <programme start="20270102222500 -0400" stop="20270102232500 -0400" channel="ontvtonight-1473777738-a3cine">
+    <title lang="es">Eres Mi Héroe</title>
   </programme>
   <programme start="20261230230000 -0400" stop="20261231004500 -0400" channel="ontvtonight-69033244-cine-latino-us">
     <title lang="es">AK-47 Temible Cuerno de Chivo</title>
@@ -27900,14 +28003,11 @@
     <title lang="es">Noche de Luz</title>
     <desc lang="es">Especial de Navidad 2026 - Season 1, Episode 2</desc>
   </programme>
-  <programme start="20261231190000 -0400" stop="20261231210000 -0400" channel="ontvtonight-69030284-television-dominicana">
-    <title lang="es">Noche duerma</title>
-  </programme>
-  <programme start="20261231210000 -0400" stop="20261231230000 -0400" channel="ontvtonight-69030284-television-dominicana">
+  <programme start="20261231190000 -0400" stop="20261231230000 -0400" channel="ontvtonight-69030284-television-dominicana">
     <title lang="es">Noche duerma</title>
   </programme>
   <programme start="20261231230000 -0400" stop="20270101000000 -0400" channel="ontvtonight-69030284-television-dominicana">
-    <title lang="es">Noticias SIN</title>
+    <title lang="es">Noticias Sin - Edic estelar</title>
   </programme>
   <programme start="20270101000000 -0400" stop="20270101020000 -0400" channel="ontvtonight-69030284-television-dominicana">
     <title lang="es">Noche duerma</title>
@@ -27916,13 +28016,13 @@
     <title lang="es">El show del mediodía</title>
   </programme>
   <programme start="20270101040000 -0400" stop="20270101050000 -0400" channel="ontvtonight-69030284-television-dominicana">
-    <title lang="es">Noticias SIN</title>
+    <title lang="es">Noticias Sin - Edic estelar</title>
   </programme>
   <programme start="20270101050000 -0400" stop="20270101060000 -0400" channel="ontvtonight-69030284-television-dominicana">
     <title lang="es">La cosa como es</title>
   </programme>
   <programme start="20270101060000 -0400" stop="20270101080000 -0400" channel="ontvtonight-69030284-television-dominicana">
-    <title lang="es">Los Leones</title>
+    <title lang="es">Qué Leones</title>
   </programme>
   <programme start="20270101080000 -0400" stop="20270101100000 -0400" channel="ontvtonight-69030284-television-dominicana">
     <title lang="es">El mangú de la mañana</title>
@@ -27955,13 +28055,13 @@
     <title lang="es">Noche duerma</title>
   </programme>
   <programme start="20270101210000 -0400" stop="20270101220000 -0400" channel="ontvtonight-69030284-television-dominicana">
-    <title lang="es">Noticias SIN</title>
+    <title lang="es">Noticias SIN y mucho más</title>
   </programme>
   <programme start="20270101220000 -0400" stop="20270101230000 -0400" channel="ontvtonight-69030284-television-dominicana">
     <title lang="es">Central de deportes</title>
   </programme>
   <programme start="20270101230000 -0400" stop="20270102000000 -0400" channel="ontvtonight-69030284-television-dominicana">
-    <title lang="es">Noticias SIN</title>
+    <title lang="es">Noticias Sin - Edic estelar</title>
   </programme>
   <programme start="20261230000000 -0400" stop="20261230050000 -0400" channel="ontvtonight-69032440-teleuniverso">
     <title lang="es">Retransmisión Programación regular</title>
@@ -28523,11 +28623,8 @@
     <title lang="es">The Walking Dead: Dead City</title>
     <desc lang="es">Si la historia fuera una conflagración</desc>
   </programme>
-  <programme start="20270102014000 -0400" stop="20270102130000 -0400" channel="ontvtonight-69047726-amc-series">
-    <title lang="es">Será anunciado</title>
-  </programme>
-  <programme start="20270102130000 -0400" stop="20270102140000 -0400" channel="ontvtonight-69047726-amc-series">
-    <title lang="es">Será anunciado</title>
+  <programme start="20270102014000 -0400" stop="20270102024000 -0400" channel="ontvtonight-69047726-amc-series">
+    <title lang="es">AMC Series</title>
   </programme>
   <programme start="20261230000000 -0400" stop="20261230003000 -0400" channel="ontvtonight-69030396-babyfirst-tv">
     <title lang="es">Baby First After Hours</title>
